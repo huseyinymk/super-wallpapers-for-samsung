@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">设置和关于</string>
+    <string name="back">返回</string>
+    <string name="version">版本 %1$s</string>
+    <string name="my_projects">我的项目</string>
+    <string name="license">许可证</string>
+    <string name="third_party_notices">第三方声明</string>
+    <string name="license_notice">基于 GNU GPL 3.0 许可</string>
+    <string name="check_at_start">启动时检查更新</string>
+    <string name="check_updates">检查更新</string>
+    <string name="checking">正在检查更新…</string>
+    <string name="up_to_date">没有可用更新</string>
+    <string name="check_failed">无法连接 GitHub – 重试</string>
+    <string name="update_available">有新版本 %1$s</string>
+    <string name="install">安装</string>
+    <string name="close">关闭</string>
+    <string name="later">以后再说</string>
+
+    <string name="link_changed">检测到链接变更</string>
+    <string name="link_expected">预期地址：</string>
+    <string name="link_new">服务器返回的地址：</string>
+    <string name="link_advice">请先打开预期地址。如果打不开，或者跳转到第二个地址，说明链接确实已迁移。如果打开的仍是项目自己的页面，请不要确认。</string>
+    <string name="more_information">更多信息</string>
+    <string name="confirm">确认</string>
+    <string name="link_why">我的项目中的链接会先向我自己的域名 yamakoglu.com 查询。这样，当地址变更时，我无需发布新版本就能更正链接。\n\n通常我的服务器会返回预期地址，页面随即打开。如果我的用户名变更，或者代码仓库被迁移或关闭，我会在服务器上填入新地址。你手中的版本不认识这个地址，因此会询问你。在你确认之前，不会打开新地址。\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">白天和夜晚</string>
+    <string name="same_as_phone">跟随手机</string>
+    <string name="always_night">始终夜晚</string>
+    <string name="always_day">始终白天</string>
+    <string name="night_dark_mode">跟随深色模式</string>
+    <string name="night_clock">跟随手机时间</string>
+    <string name="day_starts">白天开始</string>
+    <string name="night_starts">夜晚开始</string>
+    <string name="brightness">亮度</string>
+    <string name="aod">息屏提醒</string>
+    <string name="lock_screen">锁定屏幕</string>
+    <string name="home_screen">主屏幕</string>
+    <string name="reset">恢复默认</string>
+    <string name="animations">动画</string>
+    <string name="animations_on">始终开启</string>
+    <string name="animations_off">关闭</string>
+    <string name="animations_as_android">与 Android 动画缩放一致</string>
+    <string name="refresh_rate">刷新率</string>
+    <string name="resolution">分辨率</string>
+    <string name="language">语言</string>
+    <string name="report_problem">报告问题</string>
+
+    <string name="aod_title">可使用 AOD 壁纸</string>
+    <string name="aod_hint">你的手机可以在息屏提醒上显示锁定屏幕壁纸。请开启“息屏提醒”，将“何时显示”设为“始终”，并开启“显示锁定屏幕壁纸”。</string>
+    <string name="aod_settings">AOD 设置</string>
+    <string name="root_aod">通过 Root 和 Vector 显示 AOD 壁纸</string>
+    <string name="root_aod_hint">你的 One UI 版本无法在息屏提醒上显示壁纸。在已 root 并安装了 Vector 的手机上，本应用可以添加这项功能。\n\n请在 Vector 中为模块所请求的应用启用它，或在你的 root 管理器中授予“Super Wallpapers for Samsung” root 权限。root 权限仅用于在 Vector 中自动启用本应用以及重启手机。</string>
+    <string name="module_description">在息屏提醒上显示转换后的壁纸。本身就支持此功能的手机不需要它。</string>
+    <string name="switch_on">开启</string>
+    <string name="dont_show_again">不再显示</string>
+    <string name="restart_needed">手机需要重启。</string>
+    <string name="restart_update">重启后打开本应用，在壁纸上点按“更新”，然后应用你喜欢的壁纸。</string>
+    <string name="restart">重启</string>
+    <string name="get_vector">获取 Vector</string>
+
+    <string name="status_missing">未安装</string>
+    <string name="status_original">已安装原版，需要转换</string>
+    <string name="status_foreign">不是由本次安装的应用转换的。如果无法使用，请先将其移除，再重新选择 APK。</string>
+    <string name="status_outdated">由旧版本的应用转换。请更新以获得最新修复。</string>
+    <string name="status_without_aod">尚未在息屏提醒上启用。请更新以启用。</string>
+    <string name="status_with_aod">是为另一种息屏提醒设置转换的。请更新以继续使用。</string>
+    <string name="status_ready">可以使用</string>
+    <string name="status_active">使用中</string>
+
+    <string name="choose_apk">选择 APK（可多选）</string>
+    <string name="find_online">在 APKMirror 上查找</string>
+    <string name="convert">转换</string>
+    <string name="update">更新</string>
+    <string name="apply">应用</string>
+    <string name="apply_again">重新应用</string>
+    <string name="remove">移除</string>
+    <string name="landing">主屏幕视角</string>
+    <string name="landing_number">%1$s，视角 %2$d</string>
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="open_settings">打开设置</string>
+    <string name="permission_needed">要安装转换后的壁纸，请允许本应用安装未知应用，然后返回重试。</string>
+
+    <string name="working">请稍候…</string>
+    <string name="downloading">正在下载…</string>
+    <string name="converting">正在为你的手机转换…</string>
+    <string name="installing">正在安装…</string>
+    <string name="removing">正在移除…</string>
+
+    <string name="error_update">无法连接到 GitHub。请检查网络连接后重试。</string>
+    <string name="error_no_root">未获得 root 权限。\n\n请在 Vector 中启用模块并重启手机，或在你的 root 管理器中授予“Super Wallpapers for Samsung”root 权限，然后重试。</string>
+    <string name="error_no_root_off">未获得 root 权限。\n\n请在 Vector 中停用模块并重启手机，或在你的 root 管理器中授予“Super Wallpapers for Samsung”root 权限，然后重试。</string>
+    <string name="error_no_vector">未找到 Vector 2.2 或更高版本。请先在你的 root 管理器中将其作为模块安装，重启手机后再试。</string>
+    <string name="error_restart">没有 root 权限，应用无法重启手机。请自行重启。</string>
+    <string name="error_not_supported">这个文件不是受支持的 Super Wallpapers。</string>
+    <string name="error_not_original">这个文件已损坏，或不是正确的文件。请使用“在 APKMirror 上查找”所打开页面中的文件。</string>
+    <string name="error_not_arm64">这是旧的 32 位版本。请查找标有 arm64-v8a 的版本。</string>
+    <string name="error_unsupported_version">暂时无法转换这个版本的壁纸。请试试其他版本。</string>
+    <string name="error_only_removed">旧版本已移除，但新版本没有安装。请重新选择 APK 进行安装。</string>
+    <string name="error_no_app">这部手机上没有可以打开它的应用。</string>
+    <string name="error_install">Android 无法安装。如果这个壁纸是由之前安装的本应用转换的，请先将其移除。</string>
+    <string name="error_no_answer">Android 没有完成安装。在某些手机上，Play 保护机制耗时过长时会出现这种情况。请重试。如果再次出现，请立即在 Play 保护机制窗口中打开更多详情，并选择不扫描直接安装。</string>
+    <string name="error_blocked">手机阻止了安装。如果自动拦截程序已开启，请在“设置”“安全与隐私”中将其关闭，然后重试。</string>
+    <string name="error_storage">无法读取文件，或可用空间不足。转换时大约需要 400 MB。</string>
+    <string name="error_unexpected">出了点问题。请重试。如果再次出现，请先重启手机。</string>
+</resources>

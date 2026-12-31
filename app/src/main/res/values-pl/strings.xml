@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Ustawienia i informacje</string>
+    <string name="back">Wstecz</string>
+    <string name="version">Wersja %1$s</string>
+    <string name="my_projects">Moje projekty</string>
+    <string name="license">Licencja</string>
+    <string name="third_party_notices">Informacje o składnikach innych firm</string>
+    <string name="license_notice">Na licencji GNU GPL 3.0</string>
+    <string name="check_at_start">Sprawdzaj aktualizacje przy uruchomieniu</string>
+    <string name="check_updates">Sprawdź aktualizacje</string>
+    <string name="checking">Sprawdzanie aktualizacji…</string>
+    <string name="up_to_date">Brak aktualizacji</string>
+    <string name="check_failed">Brak połączenia z GitHubem – spróbuj ponownie</string>
+    <string name="update_available">Dostępna jest wersja %1$s</string>
+    <string name="install">Zainstaluj</string>
+    <string name="close">Zamknij</string>
+    <string name="later">Później</string>
+
+    <string name="link_changed">Wykryto zmianę linku</string>
+    <string name="link_expected">Oczekiwany adres:</string>
+    <string name="link_new">Adres z serwera:</string>
+    <string name="link_advice">Najpierw otwórz oczekiwany adres. Jeśli się nie otwiera lub prowadzi do drugiego, link naprawdę został przeniesiony. Jeśli nadal otwiera się strona samego projektu, nie potwierdzaj.</string>
+    <string name="more_information">Więcej informacji</string>
+    <string name="confirm">Potwierdź</string>
+    <string name="link_why">Linki w moich projektach są najpierw sprawdzane w mojej własnej domenie yamakoglu.com. Dzięki temu, gdy zmieni się adres, mogę poprawić link bez publikowania nowej wersji.\n\nZwykle mój serwer wysyła oczekiwany adres i strona otwiera się od razu. Jeśli zmieni się moja nazwa użytkownika albo repozytorium zostanie przeniesione lub zamknięte, wpisuję nowy adres na swoim serwerze. Twoja wersja nie zna tego adresu, dlatego pyta Ciebie. Nowy adres nie otworzy się, dopóki go nie potwierdzisz.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Dzień i noc</string>
+    <string name="same_as_phone">Tak jak telefon</string>
+    <string name="always_night">Zawsze noc</string>
+    <string name="always_day">Zawsze dzień</string>
+    <string name="night_dark_mode">Zgodnie z trybem ciemnym</string>
+    <string name="night_clock">Zgodnie z zegarem telefonu</string>
+    <string name="day_starts">Początek dnia</string>
+    <string name="night_starts">Początek nocy</string>
+    <string name="brightness">Jasność</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Ekran blokady</string>
+    <string name="home_screen">Ekran główny</string>
+    <string name="reset">Przywróć domyślne</string>
+    <string name="animations">Animacje</string>
+    <string name="animations_on">Zawsze włączone</string>
+    <string name="animations_off">Wyłączone</string>
+    <string name="animations_as_android">Tak jak skala animacji Androida</string>
+    <string name="refresh_rate">Częstotliwość odświeżania</string>
+    <string name="resolution">Rozdzielczość</string>
+    <string name="language">Język</string>
+    <string name="report_problem">Zgłoś problem</string>
+
+    <string name="aod_title">Dostępna tapeta AOD</string>
+    <!-- "Always On Display", "When to show", "Always" and "Show Lock screen wallpaper" are names in Samsung's settings. -->
+    <string name="aod_hint">Twój telefon może pokazywać tapetę ekranu blokady na Always On Display. Włącz Always On Display, ustaw „Kiedy wyświetlać” na „Zawsze” i włącz „Pokaż tapetę ekranu blokady”.</string>
+    <string name="aod_settings">Ustawienia AOD</string>
+    <string name="root_aod">Tapeta AOD z Root i Vector</string>
+    <string name="root_aod_hint">Twoja wersja One UI nie potrafi pokazywać tapet na Always On Display. Na telefonie z rootem i Vectorem ta aplikacja może to dodać.\n\nWłącz moduł w Vectorze dla aplikacji, o które prosi, albo przyznaj „Super Wallpapers for Samsung” dostęp root w swoim menedżerze roota. Dostęp root służy tylko do automatycznego włączenia aplikacji w Vectorze i ponownego uruchomienia telefonu.</string>
+    <string name="module_description">Pokazuje przekonwertowane tapety na Always On Display. Telefony, które potrafią to same, nie potrzebują go.</string>
+    <string name="switch_on">Włącz</string>
+    <string name="dont_show_again">Nie pokazuj więcej</string>
+    <string name="restart_needed">Telefon musi uruchomić się ponownie.</string>
+    <string name="restart_update">Potem otwórz tę aplikację, dotknij „Aktualizuj” przy swoich tapetach i zastosuj tę, która Ci się podoba.</string>
+    <string name="restart">Uruchom ponownie</string>
+    <string name="get_vector">Pobierz Vector</string>
+
+    <string name="status_missing">Nie zainstalowano</string>
+    <string name="status_original">Zainstalowano oryginalną wersję, wymaga konwersji</string>
+    <string name="status_foreign">Nieprzekonwertowana przez tę instalację aplikacji. Jeśli nie działa, usuń ją i wybierz plik APK jeszcze raz.</string>
+    <string name="status_outdated">Przekonwertowana przez starszą wersję aplikacji. Zaktualizuj ją, aby otrzymać najnowsze poprawki.</string>
+    <string name="status_without_aod">Jeszcze nieaktywna na Always On Display. Zaktualizuj ją, aby ją tam włączyć.</string>
+    <string name="status_with_aod">Przekonwertowana dla innego ustawienia Always On Display. Zaktualizuj ją, aby nadal działała.</string>
+    <string name="status_ready">Gotowa do użycia</string>
+    <string name="status_active">W użyciu</string>
+
+    <string name="choose_apk">Wybierz pliki APK</string>
+    <string name="find_online">Znajdź na APKMirror</string>
+    <string name="convert">Konwertuj</string>
+    <string name="update">Aktualizuj</string>
+    <string name="apply">Zastosuj</string>
+    <string name="apply_again">Zastosuj ponownie</string>
+    <string name="remove">Usuń</string>
+    <string name="landing">Widok ekranu głównego</string>
+    <string name="landing_number">%1$s, widok %2$d</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Anuluj</string>
+    <string name="open_settings">Otwórz ustawienia</string>
+    <string name="permission_needed">Aby instalować przekonwertowane tapety, zezwól tej aplikacji na instalowanie nieznanych aplikacji. Potem wróć i spróbuj ponownie.</string>
+
+    <string name="working">Proszę czekać…</string>
+    <string name="downloading">Pobieranie…</string>
+    <string name="converting">Konwertowanie dla Twojego telefonu…</string>
+    <string name="installing">Instalowanie…</string>
+    <string name="removing">Usuwanie…</string>
+
+    <string name="error_update">Nie można połączyć się z GitHubem. Sprawdź połączenie z internetem i spróbuj ponownie.</string>
+    <string name="error_no_root">Nie przyznano dostępu root.\n\nWłącz moduł w Vectorze i uruchom telefon ponownie albo przyznaj „Super Wallpapers for Samsung” dostęp root w swoim menedżerze roota i spróbuj jeszcze raz.</string>
+    <string name="error_no_root_off">Nie przyznano dostępu root.\n\nWyłącz moduł w Vectorze i uruchom telefon ponownie albo przyznaj „Super Wallpapers for Samsung” dostęp root w swoim menedżerze roota i spróbuj jeszcze raz.</string>
+    <string name="error_no_vector">Nie znaleziono Vectora 2.2 ani nowszego. Najpierw zainstaluj go jako moduł w swoim menedżerze roota, uruchom telefon ponownie i spróbuj jeszcze raz.</string>
+    <string name="error_restart">Aplikacja nie może uruchomić telefonu ponownie bez dostępu root. Zrób to samodzielnie.</string>
+    <string name="error_not_supported">Ten plik nie jest jedną z obsługiwanych tapet Super Wallpapers.</string>
+    <string name="error_not_original">Ten plik jest uszkodzony albo niewłaściwy. Użyj pliku, do którego prowadzi „Znajdź na APKMirror”.</string>
+    <string name="error_not_arm64">To stara wersja 32-bitowa. Poszukaj wersji oznaczonej arm64-v8a.</string>
+    <string name="error_unsupported_version">Tej wersji tapety nie można jeszcze przekonwertować. Wypróbuj inną wersję.</string>
+    <string name="error_only_removed">Stara wersja została usunięta, ale nowej nie zainstalowano. Wybierz plik APK jeszcze raz, aby ją zainstalować.</string>
+    <string name="error_no_app">Na tym telefonie nie ma aplikacji, która może to otworzyć.</string>
+    <string name="error_install">Android nie mógł jej zainstalować. Jeśli tę tapetę przekonwertowała wcześniejsza instalacja aplikacji, najpierw ją usuń.</string>
+    <string name="error_no_answer">Android nie dokończył instalacji. Na niektórych telefonach dzieje się tak, gdy Play Protect potrzebuje zbyt dużo czasu. Spróbuj ponownie. Jeśli to się powtórzy, od razu otwórz szczegóły w oknie Play Protect i wybierz instalację bez skanowania.</string>
+    <string name="error_blocked">Telefon zablokował instalację. Jeśli Automatyczna blokada jest włączona, wyłącz ją w sekcji Ustawienia, Bezpieczeństwo i prywatność i spróbuj ponownie.</string>
+    <string name="error_storage">Nie można odczytać pliku albo brakuje wolnego miejsca. Podczas konwersji potrzeba około 400 MB.</string>
+    <string name="error_unexpected">Coś poszło nie tak. Spróbuj ponownie. Jeśli to się powtórzy, najpierw uruchom telefon ponownie.</string>
+</resources>

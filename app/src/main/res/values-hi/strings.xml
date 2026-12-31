@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">सेटिंग और जानकारी</string>
+    <string name="back">वापस</string>
+    <string name="version">वर्शन %1$s</string>
+    <string name="my_projects">मेरे प्रोजेक्ट</string>
+    <string name="license">लाइसेंस</string>
+    <string name="third_party_notices">तृतीय-पक्ष सूचनाएं</string>
+    <string name="license_notice">GNU GPL 3.0 के तहत लाइसेंस प्राप्त</string>
+    <string name="check_at_start">ऐप खुलने पर अपडेट जाँचें</string>
+    <string name="check_updates">अपडेट जाँचें</string>
+    <string name="checking">अपडेट जाँचे जा रहे हैं…</string>
+    <string name="up_to_date">कोई अपडेट नहीं है</string>
+    <string name="check_failed">GitHub से कनेक्शन नहीं – फिर कोशिश करें</string>
+    <string name="update_available">वर्शन %1$s उपलब्ध है</string>
+    <string name="install">इंस्टॉल करें</string>
+    <string name="close">बंद करें</string>
+    <string name="later">बाद में</string>
+
+    <string name="link_changed">लिंक में बदलाव मिला</string>
+    <string name="link_expected">अपेक्षित पता:</string>
+    <string name="link_new">सर्वर से मिला पता:</string>
+    <string name="link_advice">पहले अपेक्षित पता खोलें। अगर वह नहीं खुलता या आपको दूसरे पते पर ले जाता है, तो लिंक वाकई बदल गया है। अगर अब भी प्रोजेक्ट का अपना पेज खुलता है, तो पुष्टि न करें।</string>
+    <string name="more_information">ज़्यादा जानकारी</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="link_why">मेरे प्रोजेक्ट के लिंक पहले मेरे अपने डोमेन yamakoglu.com से पूछे जाते हैं। इससे पता बदलने पर नया वर्शन जारी किए बिना लिंक ठीक किया जा सकता है।\n\nआम तौर पर मेरा सर्वर अपेक्षित पता भेजता है और पेज तुरंत खुल जाता है। मेरा यूज़रनेम बदलने पर, या रिपॉज़िटरी के कहीं और जाने या बंद होने पर, मेरे सर्वर पर नया पता डाल दिया जाता है। आपके पास मौजूद वर्शन उस पते को नहीं पहचानता, इसलिए आपसे पूछता है। आपकी पुष्टि से पहले नया पता नहीं खुलता।\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">दिन और रात</string>
+    <string name="same_as_phone">फ़ोन के अनुसार</string>
+    <string name="always_night">हमेशा रात</string>
+    <string name="always_day">हमेशा दिन</string>
+    <string name="night_dark_mode">डार्क मोड के अनुसार</string>
+    <string name="night_clock">फ़ोन की घड़ी के अनुसार</string>
+    <string name="day_starts">दिन की शुरुआत</string>
+    <string name="night_starts">रात की शुरुआत</string>
+    <string name="brightness">चमक</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">लॉक स्क्रीन</string>
+    <string name="home_screen">होम स्क्रीन</string>
+    <string name="reset">डिफ़ॉल्ट पर लौटें</string>
+    <string name="animations">ऐनिमेशन</string>
+    <string name="animations_on">हमेशा चालू</string>
+    <string name="animations_off">बंद</string>
+    <string name="animations_as_android">Android के ऐनिमेशन स्केल जैसा</string>
+    <string name="refresh_rate">रिफ़्रेश रेट</string>
+    <string name="resolution">रिज़ॉल्यूशन</string>
+    <string name="language">भाषा</string>
+    <string name="report_problem">समस्या बताएँ</string>
+
+    <string name="aod_title">AOD वॉलपेपर उपलब्ध है</string>
+    <string name="aod_hint">आपका फ़ोन Always On Display पर लॉक स्क्रीन वॉलपेपर दिखा सकता है। Always On Display चालू करें, “कब दिखाना है” को “हमेशा” पर रखें और “लॉक स्क्रीन वॉलपेपर दिखाएँ” चालू करें।</string>
+    <string name="aod_settings">AOD सेटिंग</string>
+    <string name="root_aod">Root और Vector से AOD वॉलपेपर</string>
+    <string name="root_aod_hint">आपका One UI वर्शन Always On Display पर वॉलपेपर नहीं दिखा सकता। Vector वाले रूट किए गए फ़ोन पर यह ऐप इसे जोड़ सकता है।\n\nVector में मॉड्यूल को उन ऐप्स के लिए चालू करें जिन्हें वह माँगता है, या अपने root मैनेजर में “Super Wallpapers for Samsung” को root एक्सेस दें। root एक्सेस का इस्तेमाल केवल ऐप को Vector में अपने आप चालू करने और फ़ोन रीस्टार्ट करने के लिए होता है।</string>
+    <string name="module_description">बदले गए वॉलपेपर को Always On Display पर दिखाता है। जो फ़ोन यह खुद कर सकते हैं उन्हें इसकी ज़रूरत नहीं।</string>
+    <string name="switch_on">चालू करें</string>
+    <string name="dont_show_again">फिर न दिखाएँ</string>
+    <string name="restart_needed">फ़ोन को रीस्टार्ट करना होगा।</string>
+    <string name="restart_update">उसके बाद यह ऐप खोलें, अपने वॉलपेपर पर “अपडेट” पर टैप करें और मनपसंद वॉलपेपर लगाएँ।</string>
+    <string name="restart">रीस्टार्ट करें</string>
+    <string name="get_vector">Vector पाएँ</string>
+
+    <string name="status_missing">इंस्टॉल नहीं है</string>
+    <string name="status_original">मूल वर्शन इंस्टॉल है, कन्वर्ट करना होगा</string>
+    <string name="status_foreign">इस ऐप के मौजूदा इंस्टॉलेशन ने कन्वर्ट नहीं किया। अगर यह न चले तो इसे हटाएँ और APK फिर से चुनें।</string>
+    <string name="status_outdated">इस ऐप के पुराने वर्शन ने कन्वर्ट किया था। नए सुधार पाने के लिए इसे अपडेट करें।</string>
+    <string name="status_without_aod">Always On Display पर अभी चालू नहीं है। वहाँ चालू करने के लिए इसे अपडेट करें।</string>
+    <string name="status_with_aod">Always On Display की किसी दूसरी सेटिंग के लिए कन्वर्ट किया गया था। यह चलता रहे, इसके लिए इसे अपडेट करें।</string>
+    <string name="status_ready">इस्तेमाल के लिए तैयार</string>
+    <string name="status_active">इस्तेमाल में</string>
+
+    <string name="choose_apk">APK (एक या कई) चुनें</string>
+    <string name="find_online">APKMirror पर खोजें</string>
+    <string name="convert">कन्वर्ट करें</string>
+    <string name="update">अपडेट</string>
+    <string name="apply">लागू करें</string>
+    <string name="apply_again">फिर से लागू करें</string>
+    <string name="remove">हटाएँ</string>
+    <string name="landing">होम स्क्रीन व्यू</string>
+    <string name="landing_number">%1$s, व्यू %2$d</string>
+    <string name="ok">ठीक है</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="open_settings">सेटिंग खोलें</string>
+    <string name="permission_needed">कन्वर्ट किए गए वॉलपेपर इंस्टॉल करने के लिए इस ऐप को अज्ञात ऐप इंस्टॉल करने की अनुमति दें। फिर वापस आकर दोबारा कोशिश करें।</string>
+
+    <string name="working">कृपया प्रतीक्षा करें…</string>
+    <string name="downloading">डाउनलोड हो रहा है…</string>
+    <string name="converting">आपके फ़ोन के लिए कन्वर्ट हो रहा है…</string>
+    <string name="installing">इंस्टॉल हो रहा है…</string>
+    <string name="removing">हटाया जा रहा है…</string>
+
+    <string name="error_update">GitHub से कनेक्ट नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।</string>
+    <string name="error_no_root">root एक्सेस नहीं मिला।\n\nVector में मॉड्यूल चालू करके फ़ोन रीस्टार्ट करें, या अपने root मैनेजर में “Super Wallpapers for Samsung” को root एक्सेस दें और फिर कोशिश करें।</string>
+    <string name="error_no_root_off">root एक्सेस नहीं मिला।\n\nVector में मॉड्यूल बंद करके फ़ोन रीस्टार्ट करें, या अपने root मैनेजर में “Super Wallpapers for Samsung” को root एक्सेस दें और फिर कोशिश करें।</string>
+    <string name="error_no_vector">Vector 2.2 या नया नहीं मिला। पहले उसे अपने root मैनेजर में मॉड्यूल के रूप में इंस्टॉल करें, फ़ोन रीस्टार्ट करें और फिर कोशिश करें।</string>
+    <string name="error_restart">root एक्सेस के बिना ऐप फ़ोन रीस्टार्ट नहीं कर सकता। कृपया इसे खुद रीस्टार्ट करें।</string>
+    <string name="error_not_supported">यह फ़ाइल समर्थित Super Wallpapers में से नहीं है।</string>
+    <string name="error_not_original">यह फ़ाइल खराब है या सही फ़ाइल नहीं है। “APKMirror पर खोजें” से खुलने वाले पेज की फ़ाइल इस्तेमाल करें।</string>
+    <string name="error_not_arm64">यह 32-बिट का पुराना वर्शन है। arm64-v8a लिखा वर्शन खोजें।</string>
+    <string name="error_unsupported_version">इस वॉलपेपर का यह वर्शन अभी कन्वर्ट नहीं हो सकता। कोई दूसरा वर्शन आज़माएँ।</string>
+    <string name="error_only_removed">पुराना वर्शन हटा दिया गया, पर नया इंस्टॉल नहीं हुआ। इसे इंस्टॉल करने के लिए APK फिर से चुनें।</string>
+    <string name="error_no_app">इस फ़ोन में ऐसा कोई ऐप नहीं है जो इसे खोल सके।</string>
+    <string name="error_install">Android इसे इंस्टॉल नहीं कर सका। अगर यह वॉलपेपर इस ऐप के पिछले इंस्टॉलेशन ने कन्वर्ट किया था, तो पहले इसे हटाएँ।</string>
+    <string name="error_no_answer">Android ने इंस्टॉलेशन पूरा नहीं किया। Play Protect के ज़्यादा समय लेने पर कुछ फ़ोन में ऐसा होता है। दोबारा कोशिश करें। फिर से हो, तो Play Protect की विंडो में तुरंत ज़्यादा जानकारी खोलें और बिना स्कैन किए इंस्टॉल करना चुनें।</string>
+    <string name="error_blocked">फ़ोन ने इंस्टॉलेशन रोक दिया। अगर ऑटो ब्लॉकर चालू है, तो सेटिंग्स, सुरक्षा और प्राइवेसी में जाकर उसे बंद करें और दोबारा कोशिश करें।</string>
+    <string name="error_storage">फ़ाइल पढ़ी नहीं जा सकी या खाली जगह कम है। कन्वर्ट करते समय लगभग 400 MB चाहिए।</string>
+    <string name="error_unexpected">कुछ गड़बड़ हुई। दोबारा कोशिश करें। फिर से हो, तो पहले फ़ोन रीस्टार्ट करें।</string>
+</resources>

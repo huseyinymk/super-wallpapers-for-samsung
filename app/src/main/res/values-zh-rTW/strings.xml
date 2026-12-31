@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">設定與關於</string>
+    <string name="back">返回</string>
+    <string name="version">版本 %1$s</string>
+    <string name="my_projects">我的專案</string>
+    <string name="license">授權條款</string>
+    <string name="third_party_notices">第三方聲明</string>
+    <string name="license_notice">依 GNU GPL 3.0 授權</string>
+    <string name="check_at_start">啟動時檢查更新</string>
+    <string name="check_updates">檢查更新</string>
+    <string name="checking">正在檢查更新…</string>
+    <string name="up_to_date">沒有可用的更新</string>
+    <string name="check_failed">無法連線至 GitHub – 請再試一次</string>
+    <string name="update_available">版本 %1$s 已推出</string>
+    <string name="install">安裝</string>
+    <string name="close">關閉</string>
+    <string name="later">稍後</string>
+
+    <string name="link_changed">偵測到連結變更</string>
+    <string name="link_expected">預期的網址：</string>
+    <string name="link_new">伺服器傳回的網址：</string>
+    <string name="link_advice">請先開啟預期的網址。如果無法開啟，或將您帶到第二個網址，表示連結確實已搬移。如果開啟的仍是專案自己的頁面，請勿確認。</string>
+    <string name="more_information">更多資訊</string>
+    <string name="confirm">確認</string>
+    <string name="link_why">我的專案中的連結會先向我自己的網域 yamakoglu.com 查詢。如此一來，當網址變更時，我不必發布新版本就能更正連結。\n\n通常我的伺服器會傳回預期的網址，頁面隨即開啟。如果我的使用者名稱變更，或是儲存庫被搬移或關閉，我會在伺服器上填入新網址。您手上的版本不認得這個網址，因此會詢問您。在您確認之前，不會開啟新網址。\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">日與夜</string>
+    <string name="same_as_phone">與手機相同</string>
+    <string name="always_night">永遠夜晚</string>
+    <string name="always_day">永遠白天</string>
+    <string name="night_dark_mode">跟隨深色模式</string>
+    <string name="night_clock">跟隨手機時鐘</string>
+    <string name="day_starts">白天開始時間</string>
+    <string name="night_starts">夜晚開始時間</string>
+    <string name="brightness">亮度</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">鎖定螢幕</string>
+    <string name="home_screen">主螢幕</string>
+    <string name="reset">還原預設值</string>
+    <string name="animations">動畫</string>
+    <string name="animations_on">永遠開啟</string>
+    <string name="animations_off">關閉</string>
+    <string name="animations_as_android">與 Android 的動畫比例相同</string>
+    <string name="refresh_rate">更新率</string>
+    <string name="resolution">解析度</string>
+    <string name="language">語言</string>
+    <string name="report_problem">回報問題</string>
+
+    <string name="aod_title">可使用 AOD 桌布</string>
+    <!-- "Always On Display", "When to show", "Always" and "Show Lock screen wallpaper" are names in Samsung's settings. -->
+    <string name="aod_hint">您的手機可以在 Always On Display 上顯示鎖定螢幕桌布。請開啟 Always On Display，將「顯示時間點」設為「永遠」，並開啟「顯示鎖定螢幕桌布」。</string>
+    <string name="aod_settings">AOD 設定</string>
+    <string name="root_aod">透過 Root 和 Vector 顯示 AOD 桌布</string>
+    <string name="root_aod_hint">您的 One UI 版本無法在 Always On Display 上顯示桌布。在已 root 並安裝 Vector 的手機上，本應用程式可以加入這項功能。\n\n請在 Vector 中為模組要求的應用程式啟用它，或在您的 root 管理程式中授予「Super Wallpapers for Samsung」root 權限。root 權限只用於在 Vector 中自動啟用本應用程式，以及重新啟動手機。</string>
+    <string name="module_description">在 Always On Display 上顯示轉換後的桌布。本身就能做到的手機不需要它。</string>
+    <string name="switch_on">開啟</string>
+    <string name="dont_show_again">不再顯示</string>
+    <string name="restart_needed">手機必須重新啟動。</string>
+    <string name="restart_update">之後請開啟本應用程式，在您的桌布上輕觸「更新」，再套用您喜歡的桌布。</string>
+    <string name="restart">重新啟動</string>
+    <string name="get_vector">取得 Vector</string>
+
+    <string name="status_missing">未安裝</string>
+    <string name="status_original">已安裝原始版本，需要轉換</string>
+    <string name="status_foreign">不是由目前安裝的本應用程式轉換。如果無法運作，請移除後重新選擇 APK。</string>
+    <string name="status_outdated">由較舊版本的本應用程式轉換。請更新以取得最新的修正。</string>
+    <string name="status_without_aod">尚未在 Always On Display 上啟用。請更新以啟用。</string>
+    <string name="status_with_aod">是為另一種 Always On Display 設定轉換的。請更新以繼續使用。</string>
+    <string name="status_ready">可以使用</string>
+    <string name="status_active">使用中</string>
+
+    <string name="choose_apk">選擇 APK</string>
+    <string name="find_online">在 APKMirror 上尋找</string>
+    <string name="convert">轉換</string>
+    <string name="update">更新</string>
+    <string name="apply">套用</string>
+    <string name="apply_again">重新套用</string>
+    <string name="remove">移除</string>
+    <string name="landing">主螢幕視角</string>
+    <string name="landing_number">%1$s，視角 %2$d</string>
+    <string name="ok">確定</string>
+    <string name="cancel">取消</string>
+    <string name="open_settings">開啟設定</string>
+    <string name="permission_needed">若要安裝轉換後的桌布，請允許本應用程式安裝未知的應用程式，然後返回再試一次。</string>
+
+    <string name="working">請稍候…</string>
+    <string name="downloading">正在下載…</string>
+    <string name="converting">正在為您的手機轉換…</string>
+    <string name="installing">正在安裝…</string>
+    <string name="removing">正在移除…</string>
+
+    <string name="error_update">無法連線至 GitHub。請檢查網際網路連線，然後再試一次。</string>
+    <string name="error_no_root">未取得 root 權限。\n\n請在 Vector 中啟用模組並重新啟動手機，或在您的 root 管理程式中授予「Super Wallpapers for Samsung」root 權限，然後再試一次。</string>
+    <string name="error_no_root_off">未取得 root 權限。\n\n請在 Vector 中停用模組並重新啟動手機，或在您的 root 管理程式中授予「Super Wallpapers for Samsung」root 權限，然後再試一次。</string>
+    <string name="error_no_vector">找不到 Vector 2.2 或更新版本。請先在您的 root 管理程式中將它安裝為模組，重新啟動手機，然後再試一次。</string>
+    <string name="error_restart">沒有 root 權限，本應用程式無法重新啟動手機。請自行重新啟動。</string>
+    <string name="error_not_supported">這個檔案不是支援的 Super Wallpapers 桌布。</string>
+    <string name="error_not_original">這個檔案已損毀，或不是正確的檔案。請使用「在 APKMirror 上尋找」所指向的檔案。</string>
+    <string name="error_not_arm64">這是舊的 32 位元版本。請尋找標示為 arm64-v8a 的版本。</string>
+    <string name="error_unsupported_version">這個版本的桌布目前還無法轉換。請試試其他版本。</string>
+    <string name="error_only_removed">舊版本已移除，但新版本沒有安裝。請重新選擇 APK 以進行安裝。</string>
+    <string name="error_no_app">這部手機上沒有可以開啟此內容的應用程式。</string>
+    <string name="error_install">Android 無法安裝。如果這個桌布是由先前安裝的本應用程式轉換，請先將它移除。</string>
+    <string name="error_no_answer">Android 未完成安裝。在某些手機上，Play 安全防護花費太久時間時會發生這種情況。請再試一次。如果再次發生，請立即在 Play 安全防護視窗中開啟詳細資訊，並選擇不掃描直接安裝。</string>
+    <string name="error_blocked">手機封鎖了安裝。如果自動封鎖程式已開啟，請在「設定」的「安全性與隱私權」中將它關閉，然後再試一次。</string>
+    <string name="error_storage">無法讀取檔案，或可用空間不足。轉換時大約需要 400 MB。</string>
+    <string name="error_unexpected">發生問題。請再試一次。如果再次發生，請先重新啟動手機。</string>
+</resources>

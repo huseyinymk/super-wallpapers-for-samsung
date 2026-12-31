@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Pengaturan &amp; Tentang</string>
+    <string name="back">Kembali</string>
+    <string name="version">Versi %1$s</string>
+    <string name="my_projects">Proyek saya</string>
+    <string name="license">Lisensi</string>
+    <string name="third_party_notices">Pemberitahuan pihak ketiga</string>
+    <string name="license_notice">Dilisensikan di bawah GNU GPL 3.0</string>
+    <string name="check_at_start">Periksa pembaruan saat aplikasi dibuka</string>
+    <string name="check_updates">Periksa pembaruan</string>
+    <string name="checking">Memeriksa pembaruan…</string>
+    <string name="up_to_date">Tidak ada pembaruan</string>
+    <string name="check_failed">Tidak terhubung ke GitHub – coba lagi</string>
+    <string name="update_available">Versi %1$s tersedia</string>
+    <string name="install">Instal</string>
+    <string name="close">Tutup</string>
+    <string name="later">Nanti</string>
+
+    <string name="link_changed">Perubahan tautan terdeteksi</string>
+    <string name="link_expected">Alamat yang diharapkan:</string>
+    <string name="link_new">Alamat dari server:</string>
+    <string name="link_advice">Buka dulu alamat yang diharapkan. Jika tidak terbuka atau membawa Anda ke alamat kedua, tautannya memang sudah pindah. Jika yang terbuka masih halaman proyek itu sendiri, jangan konfirmasi.</string>
+    <string name="more_information">Info lebih lanjut</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="link_why">Tautan di proyek saya ditanyakan dulu ke domain saya sendiri, yamakoglu.com. Dengan begitu, saat alamat berubah, saya bisa memperbaiki tautannya tanpa merilis versi baru.\n\nBiasanya server saya mengirim alamat yang diharapkan dan halamannya langsung terbuka. Jika nama pengguna saya berubah, atau repositorinya dipindahkan atau ditutup, saya memasukkan alamat baru di server saya. Versi yang Anda miliki tidak mengenal alamat itu, jadi Anda ditanya. Alamat baru tidak dibuka sebelum Anda mengonfirmasinya.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Siang dan malam</string>
+    <string name="same_as_phone">Sama dengan ponsel</string>
+    <string name="always_night">Selalu malam</string>
+    <string name="always_day">Selalu siang</string>
+    <string name="night_dark_mode">Ikuti mode gelap</string>
+    <string name="night_clock">Ikuti jam ponsel</string>
+    <string name="day_starts">Siang dimulai</string>
+    <string name="night_starts">Malam dimulai</string>
+    <string name="brightness">Kecerahan</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Layar kunci</string>
+    <string name="home_screen">Layar utama</string>
+    <string name="reset">Kembalikan ke default</string>
+    <string name="animations">Animasi</string>
+    <string name="animations_on">Selalu aktif</string>
+    <string name="animations_off">Nonaktif</string>
+    <string name="animations_as_android">Sama dengan skala animasi Android</string>
+    <string name="refresh_rate">Kecepatan refresh</string>
+    <string name="resolution">Resolusi</string>
+    <string name="language">Bahasa</string>
+    <string name="report_problem">Laporkan masalah</string>
+
+    <string name="aod_title">Wallpaper AOD tersedia</string>
+    <string name="aod_hint">Ponsel Anda bisa menampilkan wallpaper layar kunci di Always On Display. Aktifkan Always On Display, atur “Waktu untuk menampilkan” ke “Selalu”, lalu aktifkan “Tampilkan wallpaper Layar kunci”.</string>
+    <string name="aod_settings">Pengaturan AOD</string>
+    <string name="root_aod">Wallpaper AOD dengan Root &amp; Vector</string>
+    <string name="root_aod_hint">Versi One UI Anda tidak dapat menampilkan wallpaper di Always On Display. Di ponsel yang sudah di-root dan memiliki Vector, aplikasi ini dapat menambahkannya.\n\nAktifkan modul di Vector untuk aplikasi yang dimintanya, atau izinkan akses root untuk “Super Wallpapers for Samsung” di pengelola root Anda. Akses root hanya dipakai untuk mengaktifkan aplikasi di Vector secara otomatis dan memulai ulang ponsel.</string>
+    <string name="module_description">Menampilkan wallpaper yang dikonversi di Always On Display. Tidak diperlukan di ponsel yang sudah bisa melakukannya sendiri.</string>
+    <string name="switch_on">Aktifkan</string>
+    <string name="dont_show_again">Jangan tampilkan lagi</string>
+    <string name="restart_needed">Ponsel harus dimulai ulang.</string>
+    <string name="restart_update">Setelah itu buka aplikasi ini, ketuk “Perbarui” pada wallpaper Anda, lalu terapkan yang Anda suka.</string>
+    <string name="restart">Mulai ulang</string>
+    <string name="get_vector">Dapatkan Vector</string>
+
+    <string name="status_missing">Belum terpasang</string>
+    <string name="status_original">Versi asli terpasang, perlu dikonversi</string>
+    <string name="status_foreign">Tidak dikonversi oleh instalasi aplikasi ini. Jika tidak berfungsi, hapus lalu pilih APK lagi.</string>
+    <string name="status_outdated">Dikonversi oleh aplikasi versi lama. Perbarui untuk mendapatkan perbaikan terbaru.</string>
+    <string name="status_without_aod">Belum aktif di Always On Display. Perbarui untuk mengaktifkannya di sana.</string>
+    <string name="status_with_aod">Dikonversi untuk setelan Always On Display yang berbeda. Perbarui agar tetap berfungsi.</string>
+    <string name="status_ready">Siap dipakai</string>
+    <string name="status_active">Sedang dipakai</string>
+
+    <string name="choose_apk">Pilih APK (bisa beberapa)</string>
+    <string name="find_online">Cari di APKMirror</string>
+    <string name="convert">Konversi</string>
+    <string name="update">Perbarui</string>
+    <string name="apply">Terapkan</string>
+    <string name="apply_again">Terapkan ulang</string>
+    <string name="remove">Hapus</string>
+    <string name="landing">Tampilan layar utama</string>
+    <string name="landing_number">%1$s, tampilan %2$d</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="open_settings">Buka pengaturan</string>
+    <string name="permission_needed">Untuk memasang wallpaper yang sudah dikonversi, izinkan aplikasi ini memasang aplikasi tidak dikenal. Lalu kembali dan coba lagi.</string>
+
+    <string name="working">Harap tunggu…</string>
+    <string name="downloading">Mengunduh…</string>
+    <string name="converting">Mengonversi untuk ponsel Anda…</string>
+    <string name="installing">Memasang…</string>
+    <string name="removing">Menghapus…</string>
+
+    <string name="error_update">GitHub tidak dapat dijangkau. Periksa koneksi internet Anda dan coba lagi.</string>
+    <string name="error_no_root">Akses root tidak diberikan.\n\nAktifkan modul di Vector lalu mulai ulang ponsel, atau izinkan akses root untuk “Super Wallpapers for Samsung” di pengelola root Anda dan coba lagi.</string>
+    <string name="error_no_root_off">Akses root tidak diberikan.\n\nNonaktifkan modul di Vector lalu mulai ulang ponsel, atau izinkan akses root untuk “Super Wallpapers for Samsung” di pengelola root Anda dan coba lagi.</string>
+    <string name="error_no_vector">Vector 2.2 atau lebih baru tidak ditemukan. Pasang dulu sebagai modul di pengelola root Anda, mulai ulang ponsel, lalu coba lagi.</string>
+    <string name="error_restart">Aplikasi tidak dapat memulai ulang ponsel tanpa akses root. Silakan mulai ulang sendiri.</string>
+    <string name="error_not_supported">File ini bukan salah satu Super Wallpapers yang didukung.</string>
+    <string name="error_not_original">File ini rusak atau bukan file yang tepat. Gunakan file dari halaman “Cari di APKMirror”.</string>
+    <string name="error_not_arm64">Ini versi 32-bit yang lama. Cari versi yang bertanda arm64-v8a.</string>
+    <string name="error_unsupported_version">Versi wallpaper ini belum bisa dikonversi. Coba versi lain.</string>
+    <string name="error_only_removed">Versi lama sudah dihapus, tetapi versi baru belum terpasang. Pilih APK lagi untuk memasangnya.</string>
+    <string name="error_no_app">Tidak ada aplikasi di ponsel ini yang bisa membukanya.</string>
+    <string name="error_install">Android tidak dapat memasangnya. Jika wallpaper ini dikonversi oleh instalasi aplikasi ini sebelumnya, hapus dulu.</string>
+    <string name="error_no_answer">Android tidak menyelesaikan pemasangan. Ini terjadi di beberapa ponsel saat Play Protect terlalu lama. Coba lagi. Jika terulang, segera buka detail lainnya di jendela Play Protect, lalu pilih memasang tanpa pemindaian.</string>
+    <string name="error_blocked">Ponsel memblokir pemasangan. Jika Pemblokir Otomatis aktif, nonaktifkan di Pengaturan, Keamanan dan privasi, lalu coba lagi.</string>
+    <string name="error_storage">File tidak dapat dibaca atau ruang kosong tidak cukup. Sekitar 400 MB diperlukan saat konversi.</string>
+    <string name="error_unexpected">Terjadi kesalahan. Coba lagi. Jika terulang, mulai ulang ponsel terlebih dahulu.</string>
+</resources>

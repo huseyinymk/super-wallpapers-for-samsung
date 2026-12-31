@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">การตั้งค่าและเกี่ยวกับ</string>
+    <string name="back">กลับ</string>
+    <string name="version">เวอร์ชัน %1$s</string>
+    <string name="my_projects">โปรเจกต์ของฉัน</string>
+    <string name="license">สัญญาอนุญาต</string>
+    <string name="third_party_notices">ประกาศเกี่ยวกับบุคคลที่สาม</string>
+    <string name="license_notice">เผยแพร่ภายใต้สัญญาอนุญาต GNU GPL 3.0</string>
+    <string name="check_at_start">ตรวจสอบอัปเดตเมื่อเปิดแอป</string>
+    <string name="check_updates">ตรวจสอบอัปเดต</string>
+    <string name="checking">กำลังตรวจสอบอัปเดต…</string>
+    <string name="up_to_date">ไม่มีอัปเดต</string>
+    <string name="check_failed">เชื่อมต่อ GitHub ไม่ได้ – ลองอีกครั้ง</string>
+    <string name="update_available">มีเวอร์ชัน %1$s พร้อมให้ใช้งาน</string>
+    <string name="install">ติดตั้ง</string>
+    <string name="close">ปิด</string>
+    <string name="later">ภายหลัง</string>
+
+    <string name="link_changed">พบการเปลี่ยนแปลงลิงก์</string>
+    <string name="link_expected">ที่อยู่ที่คาดไว้:</string>
+    <string name="link_new">ที่อยู่จากเซิร์ฟเวอร์:</string>
+    <string name="link_advice">เปิดที่อยู่ที่คาดไว้ก่อน หากเปิดไม่ได้หรือพาคุณไปยังที่อยู่ที่สอง แสดงว่าลิงก์ย้ายไปแล้วจริง ๆ หากยังเปิดหน้าของโปรเจกต์เองอยู่ อย่ายืนยัน</string>
+    <string name="more_information">ข้อมูลเพิ่มเติม</string>
+    <string name="confirm">ยืนยัน</string>
+    <string name="link_why">ลิงก์ในโปรเจกต์ของฉันจะถามไปยังโดเมนของฉันเองคือ yamakoglu.com ก่อน เมื่อที่อยู่เปลี่ยน ฉันจึงแก้ลิงก์ได้โดยไม่ต้องออกเวอร์ชันใหม่\n\nตามปกติเซิร์ฟเวอร์ของฉันจะส่งที่อยู่ที่คาดไว้ และหน้าเว็บจะเปิดทันที หากชื่อผู้ใช้ของฉันเปลี่ยน หรือที่เก็บโค้ดถูกย้ายหรือปิด ฉันจะใส่ที่อยู่ใหม่ในเซิร์ฟเวอร์ เวอร์ชันที่คุณมีไม่รู้จักที่อยู่นั้น จึงถามคุณ ที่อยู่ใหม่จะไม่เปิดจนกว่าคุณจะยืนยัน\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">กลางวันและกลางคืน</string>
+    <string name="same_as_phone">ตามโทรศัพท์</string>
+    <string name="always_night">กลางคืนเสมอ</string>
+    <string name="always_day">กลางวันเสมอ</string>
+    <string name="night_dark_mode">ตามโหมดมืด</string>
+    <string name="night_clock">ตามนาฬิกาของโทรศัพท์</string>
+    <string name="day_starts">เริ่มกลางวัน</string>
+    <string name="night_starts">เริ่มกลางคืน</string>
+    <string name="brightness">ความสว่าง</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">หน้าจอล็อก</string>
+    <string name="home_screen">หน้าจอหลัก</string>
+    <string name="reset">คืนค่าเริ่มต้น</string>
+    <string name="animations">ภาพเคลื่อนไหว</string>
+    <string name="animations_on">เปิดเสมอ</string>
+    <string name="animations_off">ปิด</string>
+    <string name="animations_as_android">ตามสเกลภาพเคลื่อนไหวของ Android</string>
+    <string name="refresh_rate">อัตรารีเฟรช</string>
+    <string name="resolution">ความละเอียด</string>
+    <string name="language">ภาษา</string>
+    <string name="report_problem">รายงานปัญหา</string>
+
+    <string name="aod_title">ใช้วอลเปเปอร์บน AOD ได้</string>
+    <string name="aod_hint">โทรศัพท์ของคุณแสดงวอลเปเปอร์หน้าจอล็อกบน Always On Display ได้ เปิด Always On Display ตั้ง “เวลาที่จะแสดง” เป็น “ตลอดเวลา” แล้วเปิด “แสดงวอลเปเปอร์หน้าจอล็อก”</string>
+    <string name="aod_settings">ตั้งค่า AOD</string>
+    <string name="root_aod">วอลเปเปอร์ AOD ด้วย Root และ Vector</string>
+    <string name="root_aod_hint">One UI เวอร์ชันของคุณแสดงวอลเปเปอร์บน Always On Display ไม่ได้ บนโทรศัพท์ที่รูทแล้วและมี Vector แอปนี้เพิ่มความสามารถนี้ได้\n\nเปิดใช้โมดูลใน Vector สำหรับแอปที่โมดูลขอ หรืออนุญาตสิทธิ์รูทให้ “Super Wallpapers for Samsung” ในแอปจัดการรูทของคุณ สิทธิ์รูทใช้เพื่อเปิดใช้แอปใน Vector โดยอัตโนมัติและรีสตาร์ทโทรศัพท์เท่านั้น</string>
+    <string name="module_description">แสดงวอลเปเปอร์ที่แปลงแล้วบน Always On Display โทรศัพท์ที่ทำได้เองอยู่แล้วไม่จำเป็นต้องใช้</string>
+    <string name="switch_on">เปิด</string>
+    <string name="dont_show_again">ไม่ต้องแสดงอีก</string>
+    <string name="restart_needed">ต้องรีสตาร์ทโทรศัพท์</string>
+    <string name="restart_update">จากนั้นเปิดแอปนี้ แตะ “อัปเดต” ที่วอลเปเปอร์ของคุณ แล้วใช้แบบที่ต้องการ</string>
+    <string name="restart">รีสตาร์ท</string>
+    <string name="get_vector">รับ Vector</string>
+
+    <string name="status_missing">ยังไม่ได้ติดตั้ง</string>
+    <string name="status_original">ติดตั้งเวอร์ชันต้นฉบับแล้ว ต้องแปลงก่อน</string>
+    <string name="status_foreign">ไม่ได้แปลงด้วยแอปนี้ที่ติดตั้งอยู่ในปัจจุบัน หากใช้งานไม่ได้ ให้ลบออกแล้วเลือก APK ใหม่</string>
+    <string name="status_outdated">แปลงโดยแอปเวอร์ชันเก่า อัปเดตเพื่อรับการแก้ไขล่าสุด</string>
+    <string name="status_without_aod">ยังไม่เปิดใช้งานบน Always On Display อัปเดตเพื่อเปิดใช้งานที่นั่นด้วย</string>
+    <string name="status_with_aod">แปลงไว้สำหรับการตั้งค่า Always On Display แบบอื่น อัปเดตเพื่อให้ใช้งานได้ต่อไป</string>
+    <string name="status_ready">พร้อมใช้งาน</string>
+    <string name="status_active">กำลังใช้งาน</string>
+
+    <string name="choose_apk">เลือก APK (ได้หลายไฟล์)</string>
+    <string name="find_online">ค้นหาใน APKMirror</string>
+    <string name="convert">แปลง</string>
+    <string name="update">อัปเดต</string>
+    <string name="apply">ใช้</string>
+    <string name="apply_again">ใช้อีกครั้ง</string>
+    <string name="remove">ลบ</string>
+    <string name="landing">มุมมองหน้าจอหลัก</string>
+    <string name="landing_number">%1$s, มุมมอง %2$d</string>
+    <string name="ok">ตกลง</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="open_settings">เปิดการตั้งค่า</string>
+    <string name="permission_needed">หากต้องการติดตั้งวอลเปเปอร์ที่แปลงแล้ว ให้อนุญาตแอปนี้ติดตั้งแอปที่ไม่รู้จัก จากนั้นกลับมาลองอีกครั้ง</string>
+
+    <string name="working">โปรดรอสักครู่…</string>
+    <string name="downloading">กำลังดาวน์โหลด…</string>
+    <string name="converting">กำลังแปลงสำหรับโทรศัพท์ของคุณ…</string>
+    <string name="installing">กำลังติดตั้ง…</string>
+    <string name="removing">กำลังลบ…</string>
+
+    <string name="error_update">เชื่อมต่อ GitHub ไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="error_no_root">ไม่ได้รับสิทธิ์รูท\n\nเปิดใช้โมดูลใน Vector แล้วรีสตาร์ทโทรศัพท์ หรืออนุญาตสิทธิ์รูทให้ “Super Wallpapers for Samsung” ในแอปจัดการรูทของคุณ แล้วลองอีกครั้ง</string>
+    <string name="error_no_root_off">ไม่ได้รับสิทธิ์รูท\n\nปิดโมดูลใน Vector แล้วรีสตาร์ทโทรศัพท์ หรืออนุญาตสิทธิ์รูทให้ “Super Wallpapers for Samsung” ในแอปจัดการรูทของคุณ แล้วลองอีกครั้ง</string>
+    <string name="error_no_vector">ไม่พบ Vector 2.2 ขึ้นไป ติดตั้งเป็นโมดูลในแอปจัดการรูทของคุณก่อน รีสตาร์ทโทรศัพท์ แล้วลองอีกครั้ง</string>
+    <string name="error_restart">แอปรีสตาร์ทโทรศัพท์ไม่ได้หากไม่มีสิทธิ์รูท โปรดรีสตาร์ทด้วยตนเอง</string>
+    <string name="error_not_supported">ไฟล์นี้ไม่ใช่ Super Wallpapers ที่รองรับ</string>
+    <string name="error_not_original">ไฟล์นี้เสียหายหรือไม่ใช่ไฟล์ที่ถูกต้อง ใช้ไฟล์จากหน้าที่ “ค้นหาใน APKMirror” เปิดขึ้นมา</string>
+    <string name="error_not_arm64">นี่เป็นเวอร์ชัน 32 บิตแบบเก่า ให้มองหาเวอร์ชันที่ระบุว่า arm64-v8a</string>
+    <string name="error_unsupported_version">ยังแปลงวอลเปเปอร์เวอร์ชันนี้ไม่ได้ ลองใช้เวอร์ชันอื่น</string>
+    <string name="error_only_removed">ลบเวอร์ชันเก่าแล้ว แต่ยังไม่ได้ติดตั้งเวอร์ชันใหม่ เลือก APK อีกครั้งเพื่อติดตั้ง</string>
+    <string name="error_no_app">ไม่มีแอปในโทรศัพท์เครื่องนี้ที่เปิดรายการนี้ได้</string>
+    <string name="error_install">Android ติดตั้งไม่ได้ หากวอลเปเปอร์นี้ถูกแปลงโดยการติดตั้งแอปนี้ครั้งก่อน ให้ลบออกก่อน</string>
+    <string name="error_no_answer">Android ติดตั้งไม่เสร็จ โทรศัพท์บางรุ่นเป็นเช่นนี้เมื่อ Play Protect ใช้เวลานานเกินไป ลองอีกครั้ง หากเกิดขึ้นอีก ให้รีบเปิดรายละเอียดเพิ่มเติมในหน้าต่าง Play Protect แล้วเลือกติดตั้งโดยไม่สแกน</string>
+    <string name="error_blocked">โทรศัพท์บล็อกการติดตั้ง หากเปิดตัวบล็อกอัตโนมัติอยู่ ให้ปิดที่การตั้งค่า ความปลอดภัยและความเป็นส่วนตัว แล้วลองอีกครั้ง</string>
+    <string name="error_storage">อ่านไฟล์ไม่ได้ หรือพื้นที่ว่างไม่พอ ต้องใช้พื้นที่ประมาณ 400 MB ระหว่างแปลง</string>
+    <string name="error_unexpected">เกิดข้อผิดพลาดบางอย่าง ลองอีกครั้ง หากเกิดขึ้นอีก ให้รีสตาร์ทโทรศัพท์ก่อน</string>
+</resources>

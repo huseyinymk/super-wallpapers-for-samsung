@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Ρυθμίσεις και πληροφορίες</string>
+    <string name="back">Πίσω</string>
+    <string name="version">Έκδοση %1$s</string>
+    <string name="my_projects">Τα έργα μου</string>
+    <string name="license">Άδεια</string>
+    <string name="third_party_notices">Σημειώσεις τρίτων</string>
+    <string name="license_notice">Διατίθεται με την άδεια GNU GPL 3.0</string>
+    <string name="check_at_start">Έλεγχος για ενημερώσεις κατά την εκκίνηση</string>
+    <string name="check_updates">Έλεγχος για ενημερώσεις</string>
+    <string name="checking">Έλεγχος για ενημερώσεις…</string>
+    <string name="up_to_date">Δεν υπάρχει ενημέρωση</string>
+    <string name="check_failed">Δεν υπάρχει σύνδεση με το GitHub – δοκιμάστε ξανά</string>
+    <string name="update_available">Η έκδοση %1$s είναι διαθέσιμη</string>
+    <string name="install">Εγκατάσταση</string>
+    <string name="close">Κλείσιμο</string>
+    <string name="later">Αργότερα</string>
+
+    <string name="link_changed">Εντοπίστηκε αλλαγή συνδέσμου</string>
+    <string name="link_expected">Αναμενόμενη διεύθυνση:</string>
+    <string name="link_new">Διεύθυνση από τον διακομιστή:</string>
+    <string name="link_advice">Ανοίξτε πρώτα την αναμενόμενη διεύθυνση. Αν δεν ανοίγει ή σας οδηγεί στη δεύτερη, ο σύνδεσμος έχει όντως μεταφερθεί. Αν ανοίγει ακόμη η σελίδα του ίδιου του έργου, μην επιβεβαιώσετε.</string>
+    <string name="more_information">Περισσότερα</string>
+    <string name="confirm">Επιβεβαίωση</string>
+    <string name="link_why">Οι σύνδεσμοι στα έργα μου αναζητούνται πρώτα στον δικό μου τομέα, το yamakoglu.com. Έτσι, όταν αλλάζει μια διεύθυνση, μπορώ να διορθώσω τον σύνδεσμο χωρίς να δημοσιεύσω νέα έκδοση.\n\nΚανονικά ο διακομιστής μου στέλνει την αναμενόμενη διεύθυνση και η σελίδα ανοίγει αμέσως. Αν αλλάξει το όνομα χρήστη μου ή αν το αποθετήριο μεταφερθεί ή κλείσει, καταχωρίζω τη νέα διεύθυνση στον διακομιστή μου. Η έκδοση που έχετε δεν γνωρίζει αυτή τη διεύθυνση και γι’ αυτό σας ρωτά. Καμία νέα διεύθυνση δεν ανοίγει πριν την επιβεβαιώσετε.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Ημέρα και νύχτα</string>
+    <string name="same_as_phone">Όπως το τηλέφωνο</string>
+    <string name="always_night">Πάντα νύχτα</string>
+    <string name="always_day">Πάντα ημέρα</string>
+    <string name="night_dark_mode">Σύμφωνα με τη σκοτεινή λειτουργία</string>
+    <string name="night_clock">Σύμφωνα με το ρολόι του τηλεφώνου</string>
+    <string name="day_starts">Αρχή ημέρας</string>
+    <string name="night_starts">Αρχή νύχτας</string>
+    <string name="brightness">Φωτεινότητα</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Οθόνη κλειδώματος</string>
+    <string name="home_screen">Αρχική οθόνη</string>
+    <string name="reset">Επαναφορά προεπιλογής</string>
+    <string name="animations">Κινήσεις</string>
+    <string name="animations_on">Πάντα ενεργές</string>
+    <string name="animations_off">Ανενεργές</string>
+    <string name="animations_as_android">Όπως η κλίμακα κινήσεων του Android</string>
+    <string name="refresh_rate">Ρυθμός ανανέωσης</string>
+    <string name="resolution">Ανάλυση</string>
+    <string name="language">Γλώσσα</string>
+    <string name="report_problem">Αναφορά προβλήματος</string>
+
+    <string name="aod_title">Διαθέσιμο φόντο AOD</string>
+    <!-- "Always On Display", "When to show", "Always" and "Show Lock screen wallpaper" are names in Samsung's settings. -->
+    <string name="aod_hint">Το τηλέφωνό σας μπορεί να δείχνει το φόντο της οθόνης κλειδώματος στο Always On Display. Ενεργοποιήστε το Always On Display, ορίστε το «Χρόνος εμφάνισης» σε «Πάντα» και ενεργοποιήστε το «Εμφάν. φόντου οθόν. κλειδώματος».</string>
+    <string name="aod_settings">Ρυθμίσεις AOD</string>
+    <string name="root_aod">Φόντο AOD με Root και Vector</string>
+    <string name="root_aod_hint">Η έκδοση του One UI που έχετε δεν μπορεί να δείξει φόντα στο Always On Display. Σε τηλέφωνο με root και Vector, αυτή η εφαρμογή μπορεί να το προσθέσει.\n\nΕνεργοποιήστε τη μονάδα στο Vector για τις εφαρμογές που ζητά ή δώστε πρόσβαση root στο «Super Wallpapers for Samsung» από τη διαχείριση root. Η πρόσβαση root χρησιμοποιείται μόνο για την αυτόματη ενεργοποίηση της εφαρμογής στο Vector και την επανεκκίνηση του τηλεφώνου.</string>
+    <string name="module_description">Δείχνει τα μετατρεμμένα φόντα στο Always On Display. Τα τηλέφωνα που το κάνουν μόνα τους δεν το χρειάζονται.</string>
+    <string name="switch_on">Ενεργοποίηση</string>
+    <string name="dont_show_again">Να μην εμφανιστεί ξανά</string>
+    <string name="restart_needed">Το τηλέφωνο πρέπει να επανεκκινηθεί.</string>
+    <string name="restart_update">Μετά ανοίξτε αυτήν την εφαρμογή, πατήστε «Ενημέρωση» στα φόντα σας και εφαρμόστε αυτό που σας αρέσει.</string>
+    <string name="restart">Επανεκκίνηση</string>
+    <string name="get_vector">Λήψη του Vector</string>
+
+    <string name="status_missing">Δεν έχει εγκατασταθεί</string>
+    <string name="status_original">Εγκαταστάθηκε η αρχική έκδοση, χρειάζεται μετατροπή</string>
+    <string name="status_foreign">Δεν έχει μετατραπεί από αυτήν την εγκατάσταση της εφαρμογής. Αν δεν λειτουργεί, καταργήστε το και επιλέξτε ξανά το APK.</string>
+    <string name="status_outdated">Έχει μετατραπεί από παλαιότερη έκδοση της εφαρμογής. Ενημερώστε το για τις τελευταίες διορθώσεις.</string>
+    <string name="status_without_aod">Δεν είναι ακόμα ενεργό στο Always On Display. Ενημερώστε το για να ενεργοποιηθεί και εκεί.</string>
+    <string name="status_with_aod">Έχει μετατραπεί για διαφορετική ρύθμιση του Always On Display. Ενημερώστε το για να συνεχίσει να λειτουργεί.</string>
+    <string name="status_ready">Έτοιμο για χρήση</string>
+    <string name="status_active">Σε χρήση</string>
+
+    <string name="choose_apk">Επιλογή APK</string>
+    <string name="find_online">Εύρεση στο APKMirror</string>
+    <string name="convert">Μετατροπή</string>
+    <string name="update">Ενημέρωση</string>
+    <string name="apply">Εφαρμογή</string>
+    <string name="apply_again">Εφαρμογή ξανά</string>
+    <string name="remove">Κατάργηση</string>
+    <string name="landing">Προβολή αρχικής οθόνης</string>
+    <string name="landing_number">%1$s, προβολή %2$d</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="permission_needed">Για να εγκαταστήσετε μετατρεμμένα φόντα, επιτρέψτε σε αυτήν την εφαρμογή να εγκαθιστά άγνωστες εφαρμογές. Μετά επιστρέψτε και δοκιμάστε ξανά.</string>
+
+    <string name="working">Περιμένετε…</string>
+    <string name="downloading">Λήψη…</string>
+    <string name="converting">Μετατροπή για το τηλέφωνό σας…</string>
+    <string name="installing">Εγκατάσταση…</string>
+    <string name="removing">Κατάργηση…</string>
+
+    <string name="error_update">Δεν ήταν δυνατή η σύνδεση με το GitHub. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.</string>
+    <string name="error_no_root">Δεν δόθηκε πρόσβαση root.\n\nΕνεργοποιήστε τη μονάδα στο Vector και επανεκκινήστε το τηλέφωνο ή δώστε πρόσβαση root στο «Super Wallpapers for Samsung» από τη διαχείριση root και δοκιμάστε ξανά.</string>
+    <string name="error_no_root_off">Δεν δόθηκε πρόσβαση root.\n\nΑπενεργοποιήστε τη μονάδα στο Vector και επανεκκινήστε το τηλέφωνο ή δώστε πρόσβαση root στο «Super Wallpapers for Samsung» από τη διαχείριση root και δοκιμάστε ξανά.</string>
+    <string name="error_no_vector">Δεν βρέθηκε το Vector 2.2 ή νεότερο. Εγκαταστήστε το πρώτα ως μονάδα στη διαχείριση root, επανεκκινήστε το τηλέφωνο και δοκιμάστε ξανά.</string>
+    <string name="error_restart">Η εφαρμογή δεν μπορεί να επανεκκινήσει το τηλέφωνο χωρίς πρόσβαση root. Επανεκκινήστε το εσείς.</string>
+    <string name="error_not_supported">Αυτό το αρχείο δεν είναι ένα από τα Super Wallpapers που υποστηρίζονται.</string>
+    <string name="error_not_original">Αυτό το αρχείο είναι κατεστραμμένο ή δεν είναι το σωστό. Χρησιμοποιήστε το αρχείο στο οποίο οδηγεί το «Εύρεση στο APKMirror».</string>
+    <string name="error_not_arm64">Αυτή είναι μια παλιά έκδοση 32 bit. Αναζητήστε μια έκδοση με την ένδειξη arm64-v8a.</string>
+    <string name="error_unsupported_version">Αυτή η έκδοση του φόντου δεν μπορεί να μετατραπεί ακόμη. Δοκιμάστε άλλη έκδοση.</string>
+    <string name="error_only_removed">Η παλιά έκδοση καταργήθηκε, αλλά η νέα δεν εγκαταστάθηκε. Επιλέξτε ξανά το APK για να την εγκαταστήσετε.</string>
+    <string name="error_no_app">Δεν υπάρχει εφαρμογή σε αυτό το τηλέφωνο που να μπορεί να το ανοίξει.</string>
+    <string name="error_install">Το Android δεν μπόρεσε να το εγκαταστήσει. Αν αυτό το φόντο μετατράπηκε από προηγούμενη εγκατάσταση της εφαρμογής, καταργήστε το πρώτα.</string>
+    <string name="error_no_answer">Το Android δεν ολοκλήρωσε την εγκατάσταση. Αυτό συμβαίνει σε ορισμένα τηλέφωνα όταν το Play Protect αργεί πολύ. Δοκιμάστε ξανά. Αν συμβεί πάλι, ανοίξτε αμέσως τις λεπτομέρειες στο παράθυρο του Play Protect και επιλέξτε εγκατάσταση χωρίς σάρωση.</string>
+    <string name="error_blocked">Το τηλέφωνο απέκλεισε την εγκατάσταση. Αν το Εργαλείο αυτόματου αποκλεισμού είναι ενεργό, απενεργοποιήστε το από τις Ρυθμίσεις, Ασφάλεια και απόρρητο, και δοκιμάστε ξανά.</string>
+    <string name="error_storage">Δεν ήταν δυνατή η ανάγνωση του αρχείου ή δεν υπάρχει αρκετός ελεύθερος χώρος. Κατά τη μετατροπή χρειάζονται περίπου 400 MB.</string>
+    <string name="error_unexpected">Κάτι πήγε στραβά. Δοκιμάστε ξανά. Αν συμβεί πάλι, επανεκκινήστε πρώτα το τηλέφωνο.</string>
+</resources>

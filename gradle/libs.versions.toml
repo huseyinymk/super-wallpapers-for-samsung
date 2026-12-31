@@ -1,0 +1,49 @@
+# Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+# Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+#
+# This file is part of Super Wallpapers for Samsung.
+#
+# Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, version 3.
+#
+# Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+#
+# SPDX-License-Identifier: GPL-3.0-only
+
+[versions]
+agp = "9.5.3"
+kotlin = "2.5.0"
+r8 = "9.6.3"
+commonsCompress = "1.28.0"
+composeBom = "2026.12.00"
+activityCompose = "1.13.1"
+lifecycle = "2.11.1"
+xposed = "102.0.0"
+junit = "4.13.2"
+robolectric = "4.18.1"
+
+[libraries]
+apksig = { module = "com.android.tools.build:apksig", version.ref = "agp" }
+commons-compress = { module = "org.apache.commons:commons-compress", version.ref = "commonsCompress" }
+r8 = { module = "com.android.tools:r8", version.ref = "r8" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+xposed = { module = "io.github.libxposed:api", version.ref = "xposed" }
+xposed-service = { module = "io.github.libxposed:service", version.ref = "xposed" }
+junit = { module = "junit:junit", version.ref = "junit" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+compose-ui-test = { module = "androidx.compose.ui:ui-test-junit4" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

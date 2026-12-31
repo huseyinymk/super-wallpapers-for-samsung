@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">تنظیمات و درباره</string>
+    <string name="back">بازگشت</string>
+    <string name="version">نسخهٔ %1$s</string>
+    <string name="my_projects">پروژه‌های من</string>
+    <string name="license">مجوز</string>
+    <string name="third_party_notices">اعلان‌های شخص ثالث</string>
+    <string name="license_notice">منتشرشده تحت مجوز GNU GPL 3.0</string>
+    <string name="check_at_start">بررسی به‌روزرسانی هنگام باز شدن برنامه</string>
+    <string name="check_updates">بررسی به‌روزرسانی</string>
+    <string name="checking">در حال بررسی به‌روزرسانی…</string>
+    <string name="up_to_date">به‌روزرسانی موجود نیست</string>
+    <string name="check_failed">اتصال به GitHub برقرار نشد – دوباره امتحان کنید</string>
+    <string name="update_available">نسخهٔ %1$s موجود است</string>
+    <string name="install">نصب</string>
+    <string name="close">بستن</string>
+    <string name="later">بعداً</string>
+
+    <string name="link_changed">تغییر پیوند شناسایی شد</string>
+    <string name="link_expected">نشانی مورد انتظار:</string>
+    <string name="link_new">نشانی دریافتی از سرور:</string>
+    <string name="link_advice">ابتدا نشانی مورد انتظار را باز کنید. اگر باز نشد یا شما را به نشانی دوم برد، پیوند واقعاً منتقل شده است. اگر هنوز صفحهٔ خود پروژه باز می‌شود، تأیید نکنید.</string>
+    <string name="more_information">اطلاعات بیشتر</string>
+    <string name="confirm">تأیید</string>
+    <string name="link_why">پیوندهای پروژه‌های من ابتدا از دامنهٔ خودم، yamakoglu.com، پرسیده می‌شوند. به این ترتیب وقتی نشانی‌ای تغییر کند، می‌توانم بدون انتشار نسخهٔ جدید پیوند را اصلاح کنم.\n\nمعمولاً سرور من نشانی مورد انتظار را می‌فرستد و صفحه فوراً باز می‌شود. اگر نام کاربری من تغییر کند یا مخزن منتقل یا بسته شود، نشانی جدید را در سرورم وارد می‌کنم. نسخهٔ شما این نشانی را نمی‌شناسد و برای همین از شما می‌پرسد. تا شما تأیید نکنید، نشانی جدید باز نمی‌شود.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">حالت روز و شب</string>
+    <string name="same_as_phone">مانند گوشی</string>
+    <string name="always_night">همیشه شب</string>
+    <string name="always_day">همیشه روز</string>
+    <string name="night_dark_mode">پیروی از حالت تیره</string>
+    <string name="night_clock">پیروی از ساعت گوشی</string>
+    <string name="day_starts">شروع روز</string>
+    <string name="night_starts">شروع شب</string>
+    <string name="brightness">روشنایی</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">صفحه قفل</string>
+    <string name="home_screen">صفحه اصلی</string>
+    <string name="reset">بازگرداندن پیش‌فرض</string>
+    <string name="animations">پویانمایی‌ها</string>
+    <string name="animations_on">همیشه روشن</string>
+    <string name="animations_off">خاموش</string>
+    <string name="animations_as_android">مانند مقیاس پویانمایی اندروید</string>
+    <string name="refresh_rate">نرخ نوسازی</string>
+    <string name="resolution">وضوح</string>
+    <string name="language">زبان</string>
+    <string name="report_problem">گزارش مشکل</string>
+
+    <string name="aod_title">تصویرزمینهٔ AOD در دسترس است</string>
+    <!-- "Always On Display", "When to show", "Always" and "Show Lock screen wallpaper" are names in Samsung's settings. -->
+    <string name="aod_hint">گوشی شما می‌تواند تصویرزمینهٔ صفحه قفل را روی Always On Display نشان دهد. Always On Display را روشن کنید، «زمان نمایش» را روی «همیشه» بگذارید و «نمایش تصویر زمینه صفحه قفل» را روشن کنید.</string>
+    <string name="aod_settings">تنظیمات AOD</string>
+    <string name="root_aod">تصویرزمینهٔ AOD با Root و Vector</string>
+    <string name="root_aod_hint">نسخهٔ One UI شما نمی‌تواند تصویرزمینه را روی Always On Display نشان دهد. روی گوشی روت‌شده‌ای که Vector دارد، این برنامه می‌تواند آن را اضافه کند.\n\nماژول را در Vector برای برنامه‌هایی که می‌خواهد فعال کنید، یا در مدیر روت خود به «Super Wallpapers for Samsung» دسترسی روت بدهید. دسترسی روت فقط برای فعال کردن خودکار برنامه در Vector و راه‌اندازی دوبارهٔ گوشی استفاده می‌شود.</string>
+    <string name="module_description">تصویرزمینه‌های تبدیل‌شده را روی Always On Display نشان می‌دهد. گوشی‌هایی که خودشان این کار را می‌کنند به آن نیاز ندارند.</string>
+    <string name="switch_on">روشن کردن</string>
+    <string name="dont_show_again">دیگر نشان نده</string>
+    <string name="restart_needed">گوشی باید دوباره راه‌اندازی شود.</string>
+    <string name="restart_update">سپس این برنامه را باز کنید، روی تصویرزمینه‌های خود «به‌روزرسانی» را بزنید و آن را که دوست دارید اعمال کنید.</string>
+    <string name="restart">راه‌اندازی دوباره</string>
+    <string name="get_vector">دریافت Vector</string>
+
+    <string name="status_missing">نصب نشده</string>
+    <string name="status_original">نسخهٔ اصلی نصب است و باید تبدیل شود</string>
+    <string name="status_foreign">با این نصب از برنامه تبدیل نشده است. اگر کار نمی‌کند، آن را حذف کنید و فایل APK را دوباره انتخاب کنید.</string>
+    <string name="status_outdated">با نسخهٔ قدیمی‌تر برنامه تبدیل شده است. برای دریافت آخرین اصلاحات آن را به‌روزرسانی کنید.</string>
+    <string name="status_without_aod">هنوز روی Always On Display فعال نیست. برای فعال شدن در آنجا آن را به‌روزرسانی کنید.</string>
+    <string name="status_with_aod">برای تنظیم دیگری از Always On Display تبدیل شده است. برای اینکه همچنان کار کند، آن را به‌روزرسانی کنید.</string>
+    <string name="status_ready">آمادهٔ استفاده</string>
+    <string name="status_active">در حال استفاده</string>
+
+    <string name="choose_apk">انتخاب فایل APK</string>
+    <string name="find_online">یافتن در APKMirror</string>
+    <string name="convert">تبدیل</string>
+    <string name="update">به‌روزرسانی</string>
+    <string name="apply">اعمال</string>
+    <string name="apply_again">اعمال دوباره</string>
+    <string name="remove">حذف</string>
+    <string name="landing">نمای صفحه اصلی</string>
+    <string name="landing_number">%1$s، نمای %2$d</string>
+    <string name="ok">تأیید</string>
+    <string name="cancel">لغو</string>
+    <string name="open_settings">باز کردن تنظیمات</string>
+    <string name="permission_needed">برای نصب تصویرزمینه‌های تبدیل‌شده، به این برنامه اجازهٔ نصب برنامه‌های ناشناس بدهید. سپس برگردید و دوباره امتحان کنید.</string>
+
+    <string name="working">لطفاً صبر کنید…</string>
+    <string name="downloading">در حال دانلود…</string>
+    <string name="converting">در حال تبدیل برای گوشی شما…</string>
+    <string name="installing">در حال نصب…</string>
+    <string name="removing">در حال حذف…</string>
+
+    <string name="error_update">دسترسی به GitHub ممکن نشد. اتصال اینترنت را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="error_no_root">دسترسی روت داده نشد.\n\nماژول را در Vector فعال کنید و گوشی را دوباره راه‌اندازی کنید، یا در مدیر روت خود به «Super Wallpapers for Samsung» دسترسی روت بدهید و دوباره امتحان کنید.</string>
+    <string name="error_no_root_off">دسترسی روت داده نشد.\n\nماژول را در Vector غیرفعال کنید و گوشی را دوباره راه‌اندازی کنید، یا در مدیر روت خود به «Super Wallpapers for Samsung» دسترسی روت بدهید و دوباره امتحان کنید.</string>
+    <string name="error_no_vector">Vector 2.2 یا جدیدتر پیدا نشد. ابتدا آن را به‌صورت ماژول در مدیر روت خود نصب کنید، گوشی را دوباره راه‌اندازی کنید و دوباره امتحان کنید.</string>
+    <string name="error_restart">برنامه بدون دسترسی روت نمی‌تواند گوشی را دوباره راه‌اندازی کند. لطفاً خودتان این کار را انجام دهید.</string>
+    <string name="error_not_supported">این فایل یکی از Super Wallpapers پشتیبانی‌شده نیست.</string>
+    <string name="error_not_original">این فایل خراب است یا فایل درست نیست. از فایلی استفاده کنید که «یافتن در APKMirror» به آن می‌رسد.</string>
+    <string name="error_not_arm64">این یک نسخهٔ قدیمی ۳۲ بیتی است. دنبال نسخه‌ای با برچسب arm64-v8a بگردید.</string>
+    <string name="error_unsupported_version">این نسخه از تصویرزمینه هنوز قابل تبدیل نیست. نسخهٔ دیگری را امتحان کنید.</string>
+    <string name="error_only_removed">نسخهٔ قدیمی حذف شد، اما نسخهٔ جدید نصب نشد. برای نصب آن، فایل APK را دوباره انتخاب کنید.</string>
+    <string name="error_no_app">هیچ برنامه‌ای در این گوشی نمی‌تواند این را باز کند.</string>
+    <string name="error_install">اندروید نتوانست آن را نصب کند. اگر این تصویرزمینه با نصب قبلی برنامه تبدیل شده است، ابتدا آن را حذف کنید.</string>
+    <string name="error_no_answer">Android نصب را کامل نکرد. در برخی گوشی‌ها وقتی Play Protect بیش از حد طول بکشد این اتفاق می‌افتد. دوباره امتحان کنید. اگر باز هم تکرار شد، در پنجره Play Protect بلافاصله جزئیات بیشتر را باز کنید و نصب بدون اسکن را انتخاب کنید.</string>
+    <string name="error_blocked">گوشی از نصب جلوگیری کرد. اگر مسدودکننده خودکار روشن است، آن را در تنظیمات، امنیت و حریم خصوصی خاموش کنید و دوباره امتحان کنید.</string>
+    <string name="error_storage">فایل خوانده نشد یا فضای خالی کافی نیست. هنگام تبدیل حدود ۴۰۰ مگابایت لازم است.</string>
+    <string name="error_unexpected">مشکلی پیش آمد. دوباره امتحان کنید. اگر باز هم تکرار شد، ابتدا گوشی را دوباره راه‌اندازی کنید.</string>
+</resources>

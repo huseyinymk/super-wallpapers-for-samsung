@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Ayarlar ve Hakkında</string>
+    <string name="back">Geri</string>
+    <string name="version">Sürüm %1$s</string>
+    <string name="my_projects">Projelerim</string>
+    <string name="license">Lisans</string>
+    <string name="third_party_notices">Üçüncü taraf bildirimleri</string>
+    <string name="license_notice">GNU GPL 3.0 ile lisanslanmıştır</string>
+    <string name="check_at_start">Açılışta güncellemeleri denetle</string>
+    <string name="check_updates">Güncellemeleri denetle</string>
+    <string name="checking">Güncellemeler denetleniyor…</string>
+    <string name="up_to_date">Güncelleme yok</string>
+    <string name="check_failed">GitHub’a ulaşılamadı – yeniden deneyin</string>
+    <string name="update_available">%1$s sürümü hazır</string>
+    <string name="install">Yükle</string>
+    <string name="close">Kapat</string>
+    <string name="later">Sonra</string>
+
+    <string name="link_changed">Bağlantı değişikliği algılandı</string>
+    <string name="link_expected">Beklenen adres:</string>
+    <string name="link_new">Sunucudan gelen adres:</string>
+    <string name="link_advice">Önce beklenen adresi açın. Açılmıyorsa veya sizi ikinci adrese götürüyorsa bağlantı gerçekten taşınmıştır. Hâlâ projenin kendi sayfası açılıyorsa onaylamayın.</string>
+    <string name="more_information">Daha fazla bilgi</string>
+    <string name="confirm">Onayla</string>
+    <string name="link_why">Projelerimdeki bağlantılar önce kendi alan adım olan yamakoglu.com’a sorulur. Böylece bir adres değiştiğinde yeni sürüm yayınlamadan bağlantıyı düzeltebilirim.\n\nNormalde sunucum beklenen adresi gönderir ve sayfa hemen açılır. Kullanıcı adım değişirse, depo taşınır veya kapanırsa sunucuma yeni adresi girerim. Elinizdeki sürüm bu adresi tanımadığı için size sorar. Siz onaylamadan yeni adres açılmaz.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Gündüz ve gece</string>
+    <string name="same_as_phone">Telefonla aynı</string>
+    <string name="always_night">Hep gece</string>
+    <string name="always_day">Hep gündüz</string>
+    <string name="night_dark_mode">Karanlık modu takip et</string>
+    <string name="night_clock">Telefonun saatini takip et</string>
+    <string name="day_starts">Gündüz başlangıcı</string>
+    <string name="night_starts">Gece başlangıcı</string>
+    <string name="brightness">Parlaklık</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Kilit ekranı</string>
+    <string name="home_screen">Ana ekran</string>
+    <string name="reset">Varsayılana dön</string>
+    <string name="animations">Animasyonlar</string>
+    <string name="animations_on">Her zaman açık</string>
+    <string name="animations_off">Kapalı</string>
+    <string name="animations_as_android">Android’in animasyon ölçeğiyle aynı</string>
+    <string name="refresh_rate">Yenileme hızı</string>
+    <string name="resolution">Çözünürlük</string>
+    <string name="language">Dil</string>
+    <string name="report_problem">Sorun bildir</string>
+
+    <string name="aod_title">AOD duvar kağıdı kullanılabilir</string>
+    <string name="aod_hint">Telefonunuz kilit ekranı duvar kağıdını Always On Display’de gösterebilir. Always On Display’i açın, “Gösterileceği zaman” ayarını “Her zaman” yapın ve “Kilit ekranı d. kağıdını göster”i açın.</string>
+    <string name="aod_settings">AOD ayarları</string>
+    <string name="root_aod">Root ve Vector ile AOD duvar kağıdı</string>
+    <string name="root_aod_hint">One UI sürümünüz duvar kağıtlarını Always On Display’de gösteremiyor. Root’lu ve Vector yüklü bir telefonda bu uygulama bunu ekleyebilir.\n\nModülü Vector üzerinden, istediği uygulamalar için etkinleştirin ya da root yöneticinizden “Super Wallpapers for Samsung” uygulamasına root erişimi verin. Root erişimi yalnızca uygulamayı Vector’da otomatik olarak etkinleştirmek ve telefonu yeniden başlatmak için kullanılır.</string>
+    <string name="module_description">Dönüştürülen duvar kağıtlarını Always On Display’de gösterir. Bunu kendisi yapabilen telefonlarda gerekmez.</string>
+    <string name="switch_on">Aç</string>
+    <string name="dont_show_again">Tekrar gösterme</string>
+    <string name="restart_needed">Telefonun yeniden başlatılması gerekiyor.</string>
+    <string name="restart_update">Ardından bu uygulamayı açın, duvar kağıtlarınızda “Güncelle” düğmesine dokunun ve istediğinizi uygulayın.</string>
+    <string name="restart">Yeniden başlat</string>
+    <string name="get_vector">Vector’ı indir</string>
+
+    <string name="status_missing">Yüklü değil</string>
+    <string name="status_original">Orijinal sürüm yüklü, dönüştürülmeli</string>
+    <string name="status_foreign">Bu uygulama kurulumu tarafından dönüştürülmemiş. Çalışmazsa kaldırın ve APK’yı yeniden seçin.</string>
+    <string name="status_outdated">Uygulamanın eski bir sürümüyle dönüştürülmüş. En son düzeltmeler için güncelleyin.</string>
+    <string name="status_without_aod">Always On Display’de henüz etkin değil. Etkinleştirmek için güncelleyin.</string>
+    <string name="status_with_aod">Farklı bir Always On Display ayarı için dönüştürülmüş. Çalışmaya devam etmesi için güncelleyin.</string>
+    <string name="status_ready">Kullanıma hazır</string>
+    <string name="status_active">Kullanımda</string>
+
+    <string name="choose_apk">APK(’ları) seç</string>
+    <string name="find_online">APKMirror’da bul</string>
+    <string name="convert">Dönüştür</string>
+    <string name="update">Güncelle</string>
+    <string name="apply">Uygula</string>
+    <string name="apply_again">Yeniden uygula</string>
+    <string name="remove">Kaldır</string>
+    <string name="landing">Ana ekran görünümü</string>
+    <string name="landing_number">%1$s, görünüm %2$d</string>
+    <string name="ok">Tamam</string>
+    <string name="cancel">İptal</string>
+    <string name="open_settings">Ayarları aç</string>
+    <string name="permission_needed">Dönüştürülen duvar kağıtlarını yüklemek için bu uygulamaya bilinmeyen uygulamaları yükleme izni verin. Sonra geri dönüp yeniden deneyin.</string>
+
+    <string name="working">Lütfen bekleyin…</string>
+    <string name="downloading">İndiriliyor…</string>
+    <string name="converting">Telefonunuz için dönüştürülüyor…</string>
+    <string name="installing">Yükleniyor…</string>
+    <string name="removing">Kaldırılıyor…</string>
+
+    <string name="error_update">GitHub’a ulaşılamadı. İnternet bağlantınızı denetleyip yeniden deneyin.</string>
+    <string name="error_no_root">Root izni alınamadı.\n\nModülü Vector’da etkinleştirip telefonu yeniden başlatın ya da root yöneticinizden “Super Wallpapers for Samsung” uygulamasına root erişimi verip tekrar deneyin.</string>
+    <string name="error_no_root_off">Root izni alınamadı.\n\nModülü Vector’da devre dışı bırakıp telefonu yeniden başlatın ya da root yöneticinizden “Super Wallpapers for Samsung” uygulamasına root erişimi verip tekrar deneyin.</string>
+    <string name="error_no_vector">Vector 2.2 veya daha yenisi bulunamadı. Önce onu root yöneticinizde modül olarak yükleyin, telefonu yeniden başlatın ve tekrar deneyin.</string>
+    <string name="error_restart">Uygulama root erişimi olmadan telefonu yeniden başlatamaz. Lütfen telefonu kendiniz yeniden başlatın.</string>
+    <string name="error_not_supported">Bu dosya desteklenen Super Wallpapers’tan biri değil.</string>
+    <string name="error_not_original">Bu dosya bozuk ya da doğru dosya değil. “APKMirror’da bul” düğmesinin açtığı sayfadaki dosyayı kullanın.</string>
+    <string name="error_not_arm64">Bu eski bir 32 bit sürüm. arm64-v8a işaretli bir sürüm arayın.</string>
+    <string name="error_unsupported_version">Duvar kağıdının bu sürümü henüz dönüştürülemiyor. Başka bir sürüm deneyin.</string>
+    <string name="error_only_removed">Eski sürüm kaldırıldı ama yenisi yüklenemedi. Yüklemek için APK’yı yeniden seçin.</string>
+    <string name="error_no_app">Bu telefonda bunu açabilecek bir uygulama yok.</string>
+    <string name="error_install">Android yükleyemedi. Bu duvar kağıdı uygulamanın önceki bir kurulumunda dönüştürüldüyse önce kaldırın.</string>
+    <string name="error_no_answer">Android yüklemeyi tamamlamadı. Bazı telefonlarda Play Protect çok uzun sürdüğünde böyle olur. Yeniden deneyin. Tekrarlanırsa Play Protect penceresinde hemen diğer ayrıntıları açıp taramadan yüklemeyi seçin.</string>
+    <string name="error_blocked">Telefon yüklemeyi engelledi. Otomatik Engelleyici açıksa Ayarlar, Güvenlik ve gizlilik bölümünden kapatıp yeniden deneyin.</string>
+    <string name="error_storage">Dosya okunamadı ya da yeterli boş alan yok. Dönüştürme sırasında yaklaşık 400 MB gerekir.</string>
+    <string name="error_unexpected">Bir şeyler ters gitti. Yeniden deneyin. Tekrarlanırsa önce telefonu yeniden başlatın.</string>
+</resources>

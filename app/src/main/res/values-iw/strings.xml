@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">הגדרות ומידע</string>
+    <string name="back">חזרה</string>
+    <string name="version">גרסה %1$s</string>
+    <string name="my_projects">הפרויקטים שלי</string>
+    <string name="license">רישיון</string>
+    <string name="third_party_notices">הודעות צד שלישי</string>
+    <string name="license_notice">מופץ ברישיון GNU GPL 3.0</string>
+    <string name="check_at_start">בדיקת עדכונים בפתיחת האפליקציה</string>
+    <string name="check_updates">בדיקת עדכונים</string>
+    <string name="checking">בודק עדכונים…</string>
+    <string name="up_to_date">אין עדכון זמין</string>
+    <string name="check_failed">אין חיבור ל-GitHub – נסו שוב</string>
+    <string name="update_available">גרסה %1$s זמינה</string>
+    <string name="install">התקנה</string>
+    <string name="close">סגירה</string>
+    <string name="later">אחר כך</string>
+
+    <string name="link_changed">זוהה שינוי בקישור</string>
+    <string name="link_expected">הכתובת הצפויה:</string>
+    <string name="link_new">הכתובת מהשרת:</string>
+    <string name="link_advice">פתחו קודם את הכתובת הצפויה. אם היא לא נפתחת או מעבירה אתכם לכתובת השנייה, הקישור באמת עבר. אם עדיין נפתח הדף של הפרויקט עצמו, אל תאשרו.</string>
+    <string name="more_information">מידע נוסף</string>
+    <string name="confirm">אישור</string>
+    <string name="link_why">הקישורים בפרויקטים שלי נבדקים קודם מול הדומיין שלי, yamakoglu.com. כך אפשר לתקן קישור כשכתובת משתנה, בלי לפרסם גרסה חדשה.\n\nבדרך כלל השרת שלי שולח את הכתובת הצפויה והדף נפתח מיד. אם שם המשתמש שלי משתנה, או אם המאגר עובר או נסגר, הכתובת החדשה מוזנת בשרת שלי. הגרסה שברשותכם לא מכירה את הכתובת הזאת, ולכן היא שואלת אתכם. כתובת חדשה לא נפתחת לפני שתאשרו אותה.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">יום ולילה</string>
+    <string name="same_as_phone">כמו בטלפון</string>
+    <string name="always_night">תמיד לילה</string>
+    <string name="always_day">תמיד יום</string>
+    <string name="night_dark_mode">לפי המצב הכהה</string>
+    <string name="night_clock">לפי השעון של הטלפון</string>
+    <string name="day_starts">תחילת היום</string>
+    <string name="night_starts">תחילת הלילה</string>
+    <string name="brightness">בהירות</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">מסך נעילה</string>
+    <string name="home_screen">מסך הבית</string>
+    <string name="reset">שחזור ברירת המחדל</string>
+    <string name="animations">אנימציות</string>
+    <string name="animations_on">תמיד פועלות</string>
+    <string name="animations_off">כבויות</string>
+    <string name="animations_as_android">כמו קנה המידה של האנימציות ב-Android</string>
+    <string name="refresh_rate">קצב רענון</string>
+    <string name="resolution">רזולוציה</string>
+    <string name="language">שפה</string>
+    <string name="report_problem">דיווח על בעיה</string>
+
+    <string name="aod_title">טפט AOD זמין</string>
+    <!-- "Always On Display", "When to show", "Always" and "Show Lock screen wallpaper" are names in Samsung's settings. -->
+    <string name="aod_hint">הטלפון יכול להציג את טפט מסך הנעילה ב-Always On Display. הפעילו את Always On Display, הגדירו את ”עיתוי ההצגה“ ל”תמיד“ והפעילו את ”הצג את הטפט במסך הנעילה“.</string>
+    <string name="aod_settings">הגדרות AOD</string>
+    <string name="root_aod">טפט AOD עם Root ו-Vector</string>
+    <string name="root_aod_hint">גרסת One UI שלכם לא יכולה להציג טפטים ב-Always On Display. בטלפון עם root ועם Vector, האפליקציה הזו יכולה להוסיף את זה.\n\nהפעילו את המודול ב-Vector עבור האפליקציות שהוא מבקש, או תנו ל-”Super Wallpapers for Samsung“ גישת root במנהל ה-root שלכם. גישת root משמשת רק להפעלה אוטומטית של האפליקציה ב-Vector ולהפעלה מחדש של הטלפון.</string>
+    <string name="module_description">מציג את הטפטים שהומרו ב-Always On Display. טלפונים שיודעים לעשות זאת בעצמם לא צריכים אותו.</string>
+    <string name="switch_on">הפעלה</string>
+    <string name="dont_show_again">לא להציג שוב</string>
+    <string name="restart_needed">צריך להפעיל את הטלפון מחדש.</string>
+    <string name="restart_update">לאחר מכן פתחו את האפליקציה, הקישו על ”עדכון“ בטפטים שלכם והחילו את הטפט שאתם אוהבים.</string>
+    <string name="restart">הפעלה מחדש</string>
+    <string name="get_vector">הורדת Vector</string>
+
+    <string name="status_missing">לא מותקן</string>
+    <string name="status_original">הגרסה המקורית מותקנת וצריך להמיר אותה</string>
+    <string name="status_foreign">לא הומר על ידי ההתקנה הזו של האפליקציה. אם הוא לא עובד, הסירו אותו ובחרו שוב את קובץ ה-APK.</string>
+    <string name="status_outdated">הומר על ידי גרסה ישנה יותר של האפליקציה. עדכנו אותו כדי לקבל את התיקונים האחרונים.</string>
+    <string name="status_without_aod">עדיין לא פעיל ב-Always On Display. עדכנו אותו כדי להפעיל אותו גם שם.</string>
+    <string name="status_with_aod">הומר עבור הגדרה אחרת של Always On Display. עדכנו אותו כדי שימשיך לעבוד.</string>
+    <string name="status_ready">מוכן לשימוש</string>
+    <string name="status_active">בשימוש</string>
+
+    <string name="choose_apk">בחירת קובצי APK</string>
+    <string name="find_online">חיפוש ב-APKMirror</string>
+    <string name="convert">המרה</string>
+    <string name="update">עדכון</string>
+    <string name="apply">החלה</string>
+    <string name="apply_again">החלה מחדש</string>
+    <string name="remove">הסרה</string>
+    <string name="landing">תצוגת מסך הבית</string>
+    <string name="landing_number">%1$s, תצוגה %2$d</string>
+    <string name="ok">אישור</string>
+    <string name="cancel">ביטול</string>
+    <string name="open_settings">פתיחת ההגדרות</string>
+    <string name="permission_needed">כדי להתקין טפטים שהומרו, אפשרו לאפליקציה הזו להתקין אפליקציות לא מוכרות. לאחר מכן חזרו ונסו שוב.</string>
+
+    <string name="working">נא להמתין…</string>
+    <string name="downloading">מוריד…</string>
+    <string name="converting">ממיר עבור הטלפון שלכם…</string>
+    <string name="installing">מתקין…</string>
+    <string name="removing">מסיר…</string>
+
+    <string name="error_update">לא ניתן להגיע ל-GitHub. בדקו את החיבור לאינטרנט ונסו שוב.</string>
+    <string name="error_no_root">לא ניתנה גישת root.\n\nהפעילו את המודול ב-Vector והפעילו את הטלפון מחדש, או תנו ל-”Super Wallpapers for Samsung“ גישת root במנהל ה-root שלכם ונסו שוב.</string>
+    <string name="error_no_root_off">לא ניתנה גישת root.\n\nהשביתו את המודול ב-Vector והפעילו את הטלפון מחדש, או תנו ל-”Super Wallpapers for Samsung“ גישת root במנהל ה-root שלכם ונסו שוב.</string>
+    <string name="error_no_vector">לא נמצא Vector 2.2 או חדש יותר. התקינו אותו תחילה כמודול במנהל ה-root שלכם, הפעילו את הטלפון מחדש ונסו שוב.</string>
+    <string name="error_restart">האפליקציה לא יכולה להפעיל את הטלפון מחדש ללא גישת root. הפעילו אותו מחדש בעצמכם.</string>
+    <string name="error_not_supported">הקובץ הזה אינו אחד מה-Super Wallpapers הנתמכים.</string>
+    <string name="error_not_original">הקובץ פגום או שאינו הקובץ הנכון. השתמשו בקובץ ש”חיפוש ב-APKMirror“ מוביל אליו.</string>
+    <string name="error_not_arm64">זו גרסת 32 סיביות ישנה. חפשו גרסה המסומנת arm64-v8a.</string>
+    <string name="error_unsupported_version">עדיין לא ניתן להמיר את הגרסה הזו של הטפט. נסו גרסה אחרת.</string>
+    <string name="error_only_removed">הגרסה הישנה הוסרה, אבל החדשה לא הותקנה. בחרו שוב את קובץ ה-APK כדי להתקין אותה.</string>
+    <string name="error_no_app">אין בטלפון הזה אפליקציה שיכולה לפתוח את זה.</string>
+    <string name="error_install">Android לא הצליחה להתקין אותו. אם הטפט הומר על ידי התקנה קודמת של האפליקציה, הסירו אותו קודם.</string>
+    <string name="error_no_answer">Android לא השלים את ההתקנה. זה קורה בחלק מהטלפונים כש-Play Protect לוקח יותר מדי זמן. נסו שוב. אם זה קורה שוב, פתחו מיד את הפרטים הנוספים בחלון של Play Protect ובחרו להתקין ללא סריקה.</string>
+    <string name="error_blocked">הטלפון חסם את ההתקנה. אם חסימה אוטומטית מופעלת, כבו אותה תחת הגדרות, אבטחה ופרטיות, ונסו שוב.</string>
+    <string name="error_storage">לא ניתן לקרוא את הקובץ או שאין מספיק מקום פנוי. בזמן ההמרה דרושים כ-400 MB.</string>
+    <string name="error_unexpected">משהו השתבש. נסו שוב. אם זה קורה שוב, הפעילו קודם את הטלפון מחדש.</string>
+</resources>

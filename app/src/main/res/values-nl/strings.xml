@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Instellingen en info</string>
+    <string name="back">Terug</string>
+    <string name="version">Versie %1$s</string>
+    <string name="my_projects">Mijn projecten</string>
+    <string name="license">Licentie</string>
+    <string name="third_party_notices">Kennisgevingen van derden</string>
+    <string name="license_notice">Gelicentieerd onder de GNU GPL 3.0</string>
+    <string name="check_at_start">Bij het starten naar updates zoeken</string>
+    <string name="check_updates">Naar updates zoeken</string>
+    <string name="checking">Zoeken naar updates…</string>
+    <string name="up_to_date">Geen update beschikbaar</string>
+    <string name="check_failed">Geen verbinding met GitHub – opnieuw proberen</string>
+    <string name="update_available">Versie %1$s is beschikbaar</string>
+    <string name="install">Installeren</string>
+    <string name="close">Sluiten</string>
+    <string name="later">Later</string>
+
+    <string name="link_changed">Gewijzigde link gedetecteerd</string>
+    <string name="link_expected">Verwacht adres:</string>
+    <string name="link_new">Adres van de server:</string>
+    <string name="link_advice">Open eerst het verwachte adres. Opent het niet of brengt het je naar het tweede, dan is de link echt verhuisd. Opent het nog steeds de eigen pagina van het project, bevestig dan niet.</string>
+    <string name="more_information">Meer informatie</string>
+    <string name="confirm">Bevestigen</string>
+    <string name="link_why">De links in mijn projecten worden eerst opgevraagd bij mijn eigen domein, yamakoglu.com. Zo kan ik een link verbeteren wanneer een adres verandert, zonder een nieuwe versie uit te brengen.\n\nNormaal stuurt mijn server het verwachte adres en opent de pagina meteen. Als mijn gebruikersnaam verandert of de repository wordt verplaatst of gesloten, zet ik het nieuwe adres op mijn server. Jouw versie kent dat adres niet en vraagt het daarom aan jou. Een nieuw adres wordt pas geopend nadat je het hebt bevestigd.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Dag en nacht</string>
+    <string name="same_as_phone">Hetzelfde als de telefoon</string>
+    <string name="always_night">Altijd nacht</string>
+    <string name="always_day">Altijd dag</string>
+    <string name="night_dark_mode">Donkere modus volgen</string>
+    <string name="night_clock">Klok van de telefoon volgen</string>
+    <string name="day_starts">Dag begint</string>
+    <string name="night_starts">Nacht begint</string>
+    <string name="brightness">Helderheid</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Vergrendelscherm</string>
+    <string name="home_screen">Startscherm</string>
+    <string name="reset">Standaard herstellen</string>
+    <string name="animations">Animaties</string>
+    <string name="animations_on">Altijd aan</string>
+    <string name="animations_off">Uit</string>
+    <string name="animations_as_android">Zoals de animatieschaal van Android</string>
+    <string name="refresh_rate">Verversingssnelheid</string>
+    <string name="resolution">Resolutie</string>
+    <string name="language">Taal</string>
+    <string name="report_problem">Een probleem melden</string>
+
+    <string name="aod_title">AOD-achtergrond beschikbaar</string>
+    <!-- "Always On Display", "When to show", "Always" and "Show Lock screen wallpaper" are names in Samsung's settings. -->
+    <string name="aod_hint">Je telefoon kan de achtergrond van het vergrendelscherm op het Always On Display tonen. Zet Always On Display aan, zet “Wanneer weergeven” op “Altijd” en zet “Achtergrond vergr.scherm weergeven” aan.</string>
+    <string name="aod_settings">AOD-instellingen</string>
+    <string name="root_aod">AOD-achtergrond met Root &amp; Vector</string>
+    <string name="root_aod_hint">Jouw versie van One UI kan geen achtergronden op het Always On Display tonen. Op een geroote telefoon met Vector kan deze app dat toevoegen.\n\nSchakel de module in Vector in voor de apps waar hij om vraagt, of geef “Super Wallpapers for Samsung” roottoegang in je rootmanager. Roottoegang wordt alleen gebruikt om de app automatisch in Vector in te schakelen en de telefoon opnieuw op te starten.</string>
+    <string name="module_description">Toont de geconverteerde achtergronden op het Always On Display. Telefoons die dat zelf kunnen, hebben dit niet nodig.</string>
+    <string name="switch_on">Inschakelen</string>
+    <string name="dont_show_again">Niet meer tonen</string>
+    <string name="restart_needed">De telefoon moet opnieuw opstarten.</string>
+    <string name="restart_update">Open daarna deze app, tik bij je achtergronden op “Bijwerken” en pas de achtergrond toe die je mooi vindt.</string>
+    <string name="restart">Opnieuw opstarten</string>
+    <string name="get_vector">Vector downloaden</string>
+
+    <string name="status_missing">Niet geïnstalleerd</string>
+    <string name="status_original">Originele versie geïnstalleerd, moet nog worden geconverteerd</string>
+    <string name="status_foreign">Niet geconverteerd door deze installatie van de app. Werkt het niet, verwijder het dan en kies de APK opnieuw.</string>
+    <string name="status_outdated">Geconverteerd door een oudere versie van deze app. Werk bij voor de nieuwste verbeteringen.</string>
+    <string name="status_without_aod">Nog niet actief op het Always On Display. Werk bij om het daar te activeren.</string>
+    <string name="status_with_aod">Geconverteerd voor een andere instelling van het Always On Display. Werk bij zodat het blijft werken.</string>
+    <string name="status_ready">Klaar voor gebruik</string>
+    <string name="status_active">In gebruik</string>
+
+    <string name="choose_apk">APK(’s) kiezen</string>
+    <string name="find_online">Zoeken op APKMirror</string>
+    <string name="convert">Converteren</string>
+    <string name="update">Bijwerken</string>
+    <string name="apply">Toepassen</string>
+    <string name="apply_again">Opnieuw toepassen</string>
+    <string name="remove">Verwijderen</string>
+    <string name="landing">Weergave startscherm</string>
+    <string name="landing_number">%1$s, weergave %2$d</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Annuleren</string>
+    <string name="open_settings">Instellingen openen</string>
+    <string name="permission_needed">Sta deze app toe onbekende apps te installeren om geconverteerde achtergronden te installeren. Kom daarna terug en probeer het opnieuw.</string>
+
+    <string name="working">Even geduld…</string>
+    <string name="downloading">Downloaden…</string>
+    <string name="converting">Converteren voor je telefoon…</string>
+    <string name="installing">Installeren…</string>
+    <string name="removing">Verwijderen…</string>
+
+    <string name="error_update">GitHub is niet bereikbaar. Controleer je internetverbinding en probeer het opnieuw.</string>
+    <string name="error_no_root">Er is geen roottoegang verleend.\n\nSchakel de module in Vector in en start de telefoon opnieuw op, of geef “Super Wallpapers for Samsung” roottoegang in je rootmanager en probeer het opnieuw.</string>
+    <string name="error_no_root_off">Er is geen roottoegang verleend.\n\nSchakel de module in Vector uit en start de telefoon opnieuw op, of geef “Super Wallpapers for Samsung” roottoegang in je rootmanager en probeer het opnieuw.</string>
+    <string name="error_no_vector">Vector 2.2 of nieuwer is niet gevonden. Installeer het eerst als module in je rootmanager, start de telefoon opnieuw op en probeer het opnieuw.</string>
+    <string name="error_restart">De app kan de telefoon niet opnieuw opstarten zonder roottoegang. Doe dit zelf.</string>
+    <string name="error_not_supported">Dit bestand is geen van de ondersteunde Super Wallpapers.</string>
+    <string name="error_not_original">Dit bestand is beschadigd of is niet het juiste. Gebruik het bestand waar “Zoeken op APKMirror” naartoe leidt.</string>
+    <string name="error_not_arm64">Dit is een oude 32-bits versie. Zoek een versie met de aanduiding arm64-v8a.</string>
+    <string name="error_unsupported_version">Deze versie van de achtergrond kan nog niet worden geconverteerd. Probeer een andere versie.</string>
+    <string name="error_only_removed">De oude versie is verwijderd, maar de nieuwe is niet geïnstalleerd. Kies de APK opnieuw om die te installeren.</string>
+    <string name="error_no_app">Er is geen app op deze telefoon die dit kan openen.</string>
+    <string name="error_install">Android kon het niet installeren. Is deze achtergrond geconverteerd door een eerdere installatie van deze app, verwijder die dan eerst.</string>
+    <string name="error_no_answer">Android heeft de installatie niet voltooid. Dat gebeurt op sommige telefoons als Play Protect te lang duurt. Probeer het opnieuw. Gebeurt het weer, open dan meteen de details in het venster van Play Protect en kies voor installeren zonder scan.</string>
+    <string name="error_blocked">De telefoon heeft de installatie geblokkeerd. Staat Automatisch blokkeren aan, zet het dan uit onder Instellingen, Beveiliging en privacy, en probeer het opnieuw.</string>
+    <string name="error_storage">Het bestand kon niet worden gelezen of er is te weinig vrije ruimte. Tijdens het converteren is ongeveer 400 MB nodig.</string>
+    <string name="error_unexpected">Er is iets misgegaan. Probeer het opnieuw. Gebeurt het weer, start dan eerst de telefoon opnieuw op.</string>
+</resources>

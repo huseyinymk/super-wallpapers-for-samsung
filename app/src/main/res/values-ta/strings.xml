@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">அமைப்புகளும் தகவலும்</string>
+    <string name="back">பின்செல்</string>
+    <string name="version">பதிப்பு %1$s</string>
+    <string name="my_projects">எனது திட்டங்கள்</string>
+    <string name="license">உரிமம்</string>
+    <string name="third_party_notices">மூன்றாம் தரப்பு அறிவிப்புகள்</string>
+    <string name="license_notice">GNU GPL 3.0 உரிமத்தின் கீழ் வழங்கப்படுகிறது</string>
+    <string name="check_at_start">ஆப்ஸ் தொடங்கும்போது புதுப்பிப்புகளைச் சரிபார்</string>
+    <string name="check_updates">புதுப்பிப்புகளைச் சரிபார்</string>
+    <string name="checking">புதுப்பிப்புகளைச் சரிபார்க்கிறது…</string>
+    <string name="up_to_date">புதுப்பிப்பு இல்லை</string>
+    <string name="check_failed">GitHub இணைப்பு இல்லை – மீண்டும் முயலவும்</string>
+    <string name="update_available">பதிப்பு %1$s கிடைக்கிறது</string>
+    <string name="install">நிறுவு</string>
+    <string name="close">மூடு</string>
+    <string name="later">பிறகு</string>
+
+    <string name="link_changed">இணைப்பு மாற்றம் கண்டறியப்பட்டது</string>
+    <string name="link_expected">எதிர்பார்த்த முகவரி:</string>
+    <string name="link_new">சேவையகத்திலிருந்து வந்த முகவரி:</string>
+    <string name="link_advice">முதலில் எதிர்பார்த்த முகவரியைத் திறக்கவும். அது திறக்கவில்லை அல்லது இரண்டாவது முகவரிக்கு அழைத்துச் சென்றால், இணைப்பு உண்மையிலேயே மாறியுள்ளது. இன்னும் திட்டத்தின் சொந்தப் பக்கமே திறந்தால், உறுதிப்படுத்த வேண்டாம்.</string>
+    <string name="more_information">மேலும் தகவல்</string>
+    <string name="confirm">உறுதிசெய்</string>
+    <string name="link_why">எனது திட்டங்களில் உள்ள இணைப்புகள் முதலில் எனது சொந்த டொமைனான yamakoglu.com-இடம் கேட்கப்படுகின்றன. இதனால் ஒரு முகவரி மாறும்போது, புதிய பதிப்பை வெளியிடாமலேயே இணைப்பைச் சரிசெய்ய முடிகிறது.\n\nவழக்கமாக எனது சேவையகம் எதிர்பார்த்த முகவரியை அனுப்பும், பக்கம் உடனே திறக்கும். எனது பயனர்பெயர் மாறினாலோ, களஞ்சியம் இடம் மாறினாலோ மூடப்பட்டாலோ, புதிய முகவரியை எனது சேவையகத்தில் பதிவு செய்வேன். உங்களிடம் உள்ள பதிப்புக்கு அந்த முகவரி தெரியாது, அதனால் உங்களிடம் கேட்கிறது. நீங்கள் உறுதிசெய்யும் வரை புதிய முகவரி திறக்காது.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">பகலும் இரவும்</string>
+    <string name="same_as_phone">ஃபோன் போலவே</string>
+    <string name="always_night">எப்போதும் இரவு</string>
+    <string name="always_day">எப்போதும் பகல்</string>
+    <string name="night_dark_mode">டார்க் பயன்முறைப்படி</string>
+    <string name="night_clock">ஃபோன் கடிகாரப்படி</string>
+    <string name="day_starts">பகல் தொடக்கம்</string>
+    <string name="night_starts">இரவு தொடக்கம்</string>
+    <string name="brightness">ஒளிர்வு</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">லாக் ஸ்கிரீன்</string>
+    <string name="home_screen">முகப்புத் திரை</string>
+    <string name="reset">இயல்புநிலைக்குத் திரும்பு</string>
+    <string name="animations">அனிமேஷன்கள்</string>
+    <string name="animations_on">எப்போதும் இயக்கு</string>
+    <string name="animations_off">அணை</string>
+    <string name="animations_as_android">Android அனிமேஷன் அளவின்படி</string>
+    <string name="refresh_rate">புதுப்பிப்பு வீதம்</string>
+    <string name="resolution">தெளிவுத்திறன்</string>
+    <string name="language">மொழி</string>
+    <string name="report_problem">சிக்கலைப் புகாரளி</string>
+
+    <string name="aod_title">AOD வால்பேப்பர் கிடைக்கிறது</string>
+    <string name="aod_hint">உங்கள் ஃபோன் லாக் ஸ்கிரீன் வால்பேப்பரை Always On Display-இல் காட்ட முடியும். Always On Display-ஐ இயக்கி, “எப்போது காட்ட வேண்டும்” என்பதை “எப்போதும்” என அமைத்து, “பூட்டு திரை வால்பேப்பரை காட்டுக” என்பதை இயக்கவும்.</string>
+    <string name="aod_settings">AOD அமைப்புகள்</string>
+    <string name="root_aod">Root &amp; Vector மூலம் AOD வால்பேப்பர்</string>
+    <string name="root_aod_hint">உங்கள் One UI பதிப்பால் Always On Display-இல் வால்பேப்பரைக் காட்ட முடியாது. Vector உள்ள ரூட் செய்யப்பட்ட ஃபோனில் இந்த ஆப்ஸ் அதைச் சேர்க்கும்.\n\nVector-இல் தொகுதி கேட்கும் ஆப்ஸ்களுக்கு அதை இயக்குங்கள், அல்லது உங்கள் root மேலாளரில் “Super Wallpapers for Samsung”-க்கு root அணுகலை வழங்குங்கள். Vector-இல் ஆப்ஸைத் தானாக இயக்கவும் ஃபோனை மறுதொடக்கம் செய்யவும் மட்டுமே root அணுகல் பயன்படுகிறது.</string>
+    <string name="module_description">மாற்றப்பட்ட வால்பேப்பர்களை Always On Display-இல் காட்டுகிறது. இதைத் தாமே செய்யக்கூடிய ஃபோன்களுக்கு இது தேவையில்லை.</string>
+    <string name="switch_on">இயக்கு</string>
+    <string name="dont_show_again">மீண்டும் காட்டாதே</string>
+    <string name="restart_needed">ஃபோனை மறுதொடக்கம் செய்ய வேண்டும்.</string>
+    <string name="restart_update">பிறகு இந்த ஆப்ஸைத் திறந்து, உங்கள் வால்பேப்பர்களில் “புதுப்பி” என்பதைத் தட்டி, விரும்பியதைப் பயன்படுத்துங்கள்.</string>
+    <string name="restart">மறுதொடக்கம்</string>
+    <string name="get_vector">Vector-ஐப் பெறு</string>
+
+    <string name="status_missing">நிறுவப்படவில்லை</string>
+    <string name="status_original">அசல் பதிப்பு நிறுவப்பட்டுள்ளது, மாற்ற வேண்டும்</string>
+    <string name="status_foreign">இந்த ஆப்ஸின் இந்த நிறுவலால் மாற்றப்படவில்லை. வேலை செய்யாவிட்டால், அதை நீக்கிவிட்டு APK-ஐ மீண்டும் தேர்வு செய்யவும்.</string>
+    <string name="status_outdated">இந்த ஆப்ஸின் பழைய பதிப்பால் மாற்றப்பட்டது. சமீபத்திய திருத்தங்களைப் பெறப் புதுப்பிக்கவும்.</string>
+    <string name="status_without_aod">Always On Display-இல் இன்னும் செயலில் இல்லை. அங்கே செயல்படுத்தப் புதுப்பிக்கவும்.</string>
+    <string name="status_with_aod">Always On Display-இன் வேறு அமைப்புக்காக மாற்றப்பட்டது. தொடர்ந்து வேலை செய்யப் புதுப்பிக்கவும்.</string>
+    <string name="status_ready">பயன்படுத்தத் தயார்</string>
+    <string name="status_active">பயன்பாட்டில் உள்ளது</string>
+
+    <string name="choose_apk">APK(கள்) தேர்வு</string>
+    <string name="find_online">APKMirror-இல் தேடு</string>
+    <string name="convert">மாற்று</string>
+    <string name="update">புதுப்பி</string>
+    <string name="apply">பயன்படுத்து</string>
+    <string name="apply_again">மீண்டும் பயன்படுத்து</string>
+    <string name="remove">நீக்கு</string>
+    <string name="landing">முகப்புத் திரைக் காட்சி</string>
+    <string name="landing_number">%1$s, காட்சி %2$d</string>
+    <string name="ok">சரி</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="open_settings">அமைப்புகளைத் திற</string>
+    <string name="permission_needed">மாற்றிய வால்பேப்பர்களை நிறுவ, தெரியாத ஆப்ஸை நிறுவ இந்த ஆப்ஸை அனுமதிக்கவும். பிறகு திரும்பி வந்து மீண்டும் முயலவும்.</string>
+
+    <string name="working">காத்திருக்கவும்…</string>
+    <string name="downloading">பதிவிறக்குகிறது…</string>
+    <string name="converting">உங்கள் ஃபோனுக்காக மாற்றுகிறது…</string>
+    <string name="installing">நிறுவுகிறது…</string>
+    <string name="removing">நீக்குகிறது…</string>
+
+    <string name="error_update">GitHub-ஐ அடைய முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
+    <string name="error_no_root">root அணுகல் கிடைக்கவில்லை.\n\nVector-இல் தொகுதியை இயக்கி ஃபோனை மறுதொடக்கம் செய்யுங்கள், அல்லது உங்கள் root மேலாளரில் “Super Wallpapers for Samsung”-க்கு root அணுகலை அனுமதித்து மீண்டும் முயலுங்கள்.</string>
+    <string name="error_no_root_off">root அணுகல் கிடைக்கவில்லை.\n\nVector-இல் தொகுதியை முடக்கி ஃபோனை மறுதொடக்கம் செய்யுங்கள், அல்லது உங்கள் root மேலாளரில் “Super Wallpapers for Samsung”-க்கு root அணுகலை அனுமதித்து மீண்டும் முயலுங்கள்.</string>
+    <string name="error_no_vector">Vector 2.2 அல்லது புதியது காணப்படவில்லை. முதலில் அதை உங்கள் root மேலாளரில் தொகுதியாக நிறுவி, ஃபோனை மறுதொடக்கம் செய்து மீண்டும் முயலுங்கள்.</string>
+    <string name="error_restart">root அணுகல் இல்லாமல் ஆப்ஸால் ஃபோனை மறுதொடக்கம் செய்ய முடியாது. நீங்களே மறுதொடக்கம் செய்யுங்கள்.</string>
+    <string name="error_not_supported">இந்தக் கோப்பு ஆதரிக்கப்படும் Super Wallpapers-இல் ஒன்றல்ல.</string>
+    <string name="error_not_original">இந்தக் கோப்பு சேதமடைந்துள்ளது அல்லது சரியான கோப்பு அல்ல. “APKMirror-இல் தேடு” திறக்கும் பக்கத்தில் உள்ள கோப்பைப் பயன்படுத்துங்கள்.</string>
+    <string name="error_not_arm64">இது பழைய 32-bit பதிப்பு. arm64-v8a எனக் குறிக்கப்பட்ட பதிப்பைத் தேடுங்கள்.</string>
+    <string name="error_unsupported_version">வால்பேப்பரின் இந்தப் பதிப்பை இன்னும் மாற்ற முடியாது. வேறு பதிப்பை முயலவும்.</string>
+    <string name="error_only_removed">பழைய பதிப்பு நீக்கப்பட்டது, ஆனால் புதியது நிறுவப்படவில்லை. நிறுவ APK-ஐ மீண்டும் தேர்வு செய்யவும்.</string>
+    <string name="error_no_app">இதைத் திறக்கக்கூடிய ஆப்ஸ் இந்த ஃபோனில் இல்லை.</string>
+    <string name="error_install">Android-ஆல் நிறுவ முடியவில்லை. இந்த வால்பேப்பர் இந்த ஆப்ஸின் முந்தைய நிறுவலால் மாற்றப்பட்டிருந்தால், முதலில் அதை நீக்கவும்.</string>
+    <string name="error_no_answer">Android நிறுவலை முடிக்கவில்லை. Play Protect அதிக நேரம் எடுத்தால் சில ஃபோன்களில் இது நடக்கும். மீண்டும் முயலவும். மீண்டும் நடந்தால், Play Protect சாளரத்தில் உடனே கூடுதல் விவரங்களைத் திறந்து, ஸ்கேன் செய்யாமல் நிறுவுவதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="error_blocked">ஃபோன் நிறுவலைத் தடுத்தது. தானியக்க தடுப்பு இயக்கத்தில் இருந்தால், அமைவுகளில் “பாதுகாப்பு, தனிப்பயன்” என்பதில் அதை அணைத்து மீண்டும் முயலவும்.</string>
+    <string name="error_storage">கோப்பைப் படிக்க முடியவில்லை அல்லது போதுமான இடம் இல்லை. மாற்றும்போது சுமார் 400 MB தேவை.</string>
+    <string name="error_unexpected">ஏதோ தவறு நடந்தது. மீண்டும் முயலவும். மீண்டும் நடந்தால், முதலில் ஃபோனை மறுதொடக்கம் செய்யவும்.</string>
+</resources>

@@ -1,0 +1,113 @@
+# Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+# Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+#
+# This file is part of Super Wallpapers for Samsung.
+#
+# Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, version 3.
+#
+# Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+#
+# SPDX-License-Identifier: GPL-3.0-only
+
+name: Bug Report
+description: Report a bug in Super Wallpapers for Samsung, or a phone it does not work on
+labels: ["bug"]
+body:
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-submission checklist
+      description: Check every box before submitting.
+      options:
+        - label: I am using the latest release of **Super Wallpapers for Samsung**.
+          required: true
+        - label: I have searched [existing issues](https://github.com/huseyinymk/super-wallpapers-for-samsung/issues) and this is **not a duplicate**.
+          required: true
+        - label: I have read the [FAQ](https://github.com/huseyinymk/super-wallpapers-for-samsung#faq) and my issue is not covered there.
+          required: true
+        - label: This is not a security problem. Those are [reported privately](https://github.com/huseyinymk/super-wallpapers-for-samsung/blob/main/SECURITY.md).
+          required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Phone, Android and One UI version
+      placeholder: e.g. Galaxy S26 Ultra, Android 16, One UI 8.5
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      description: Shown in the app under Settings & About.
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: wallpaper
+    attributes:
+      label: Wallpaper
+      multiple: true
+      options:
+        - Earth
+        - Moon
+        - Mars
+        - Saturn
+        - Geometry
+        - Snow Mountain
+        - Flyme
+        - None, the app itself
+    validations:
+      required: true
+
+  - type: dropdown
+    id: place
+    attributes:
+      label: Where does it go wrong?
+      multiple: true
+      options:
+        - Converting or installing
+        - Applying
+        - Always On Display
+        - Lock screen
+        - Home screen
+        - The app itself
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you expect to happen, and what actually happened? Do not attach any APK.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Apply ... to the home screen and lock screen
+        2. Lock the phone
+        3. See ...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission
+      options:
+        - label: I allow what I write and attach in this issue, including my later comments, to be used, changed and published in every version of Super Wallpapers for Samsung, free of charge and under any license.
+          required: true

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Cài đặt &amp; Giới thiệu</string>
+    <string name="back">Quay lại</string>
+    <string name="version">Phiên bản %1$s</string>
+    <string name="my_projects">Dự án của tôi</string>
+    <string name="license">Giấy phép</string>
+    <string name="third_party_notices">Thông báo về bên thứ ba</string>
+    <string name="license_notice">Được cấp phép theo GNU GPL 3.0</string>
+    <string name="check_at_start">Kiểm tra cập nhật khi mở ứng dụng</string>
+    <string name="check_updates">Kiểm tra cập nhật</string>
+    <string name="checking">Đang kiểm tra cập nhật…</string>
+    <string name="up_to_date">Không có bản cập nhật</string>
+    <string name="check_failed">Không kết nối được GitHub – thử lại</string>
+    <string name="update_available">Đã có phiên bản %1$s</string>
+    <string name="install">Cài đặt</string>
+    <string name="close">Đóng</string>
+    <string name="later">Để sau</string>
+
+    <string name="link_changed">Phát hiện thay đổi liên kết</string>
+    <string name="link_expected">Địa chỉ dự kiến:</string>
+    <string name="link_new">Địa chỉ từ máy chủ:</string>
+    <string name="link_advice">Trước tiên hãy mở địa chỉ dự kiến. Nếu địa chỉ đó không mở được hoặc đưa bạn đến địa chỉ thứ hai thì liên kết thực sự đã chuyển. Nếu vẫn mở trang của chính dự án thì đừng xác nhận.</string>
+    <string name="more_information">Thông tin thêm</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="link_why">Các liên kết trong dự án của tôi trước hết được hỏi từ tên miền riêng của tôi là yamakoglu.com. Nhờ vậy, khi một địa chỉ thay đổi, tôi có thể sửa liên kết mà không cần phát hành phiên bản mới.\n\nThông thường máy chủ của tôi gửi địa chỉ dự kiến và trang mở ngay. Nếu tên người dùng của tôi thay đổi, hoặc kho mã nguồn bị chuyển hay đóng, tôi sẽ nhập địa chỉ mới trên máy chủ. Phiên bản bạn đang có không biết địa chỉ đó nên sẽ hỏi bạn. Địa chỉ mới sẽ không được mở trước khi bạn xác nhận.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Ngày và đêm</string>
+    <string name="same_as_phone">Theo điện thoại</string>
+    <string name="always_night">Luôn ban đêm</string>
+    <string name="always_day">Luôn ban ngày</string>
+    <string name="night_dark_mode">Theo chế độ tối</string>
+    <string name="night_clock">Theo đồng hồ điện thoại</string>
+    <string name="day_starts">Bắt đầu ban ngày</string>
+    <string name="night_starts">Bắt đầu ban đêm</string>
+    <string name="brightness">Độ sáng</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Màn hình khóa</string>
+    <string name="home_screen">Màn hình chính</string>
+    <string name="reset">Khôi phục mặc định</string>
+    <string name="animations">Hiệu ứng động</string>
+    <string name="animations_on">Luôn bật</string>
+    <string name="animations_off">Tắt</string>
+    <string name="animations_as_android">Theo tỷ lệ hiệu ứng động của Android</string>
+    <string name="refresh_rate">Tần số quét</string>
+    <string name="resolution">Độ phân giải</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="report_problem">Báo cáo sự cố</string>
+
+    <string name="aod_title">Có thể dùng hình nền trên AOD</string>
+    <string name="aod_hint">Điện thoại của bạn có thể hiển thị hình nền màn hình khóa trên Always On Display. Hãy bật Always On Display, đặt “Thời điểm hiển thị” thành “Luôn luôn” và bật “Hiển thị hình nền màn hình Khóa”.</string>
+    <string name="aod_settings">Cài đặt AOD</string>
+    <string name="root_aod">Hình nền AOD bằng Root &amp; Vector</string>
+    <string name="root_aod_hint">Phiên bản One UI của bạn không thể hiển thị hình nền trên Always On Display. Trên điện thoại đã root và có Vector, ứng dụng này có thể thêm tính năng đó.\n\nHãy bật mô-đun trong Vector cho các ứng dụng mà nó yêu cầu, hoặc cấp quyền root cho “Super Wallpapers for Samsung” trong trình quản lý root. Quyền root chỉ được dùng để tự động bật ứng dụng trong Vector và khởi động lại điện thoại.</string>
+    <string name="module_description">Hiển thị hình nền đã chuyển đổi trên Always On Display. Điện thoại tự làm được điều này thì không cần.</string>
+    <string name="switch_on">Bật</string>
+    <string name="dont_show_again">Không hiện lại</string>
+    <string name="restart_needed">Điện thoại cần khởi động lại.</string>
+    <string name="restart_update">Sau đó mở ứng dụng này, chạm “Cập nhật” ở các hình nền của bạn rồi áp dụng hình bạn thích.</string>
+    <string name="restart">Khởi động lại</string>
+    <string name="get_vector">Tải Vector</string>
+
+    <string name="status_missing">Chưa cài đặt</string>
+    <string name="status_original">Đã cài bản gốc, cần chuyển đổi</string>
+    <string name="status_foreign">Không được chuyển đổi bởi lần cài đặt này của ứng dụng. Nếu không hoạt động, hãy gỡ rồi chọn lại APK.</string>
+    <string name="status_outdated">Được chuyển đổi bởi phiên bản cũ hơn của ứng dụng. Hãy cập nhật để có các bản sửa lỗi mới nhất.</string>
+    <string name="status_without_aod">Chưa hoạt động trên Always On Display. Hãy cập nhật để bật ở đó.</string>
+    <string name="status_with_aod">Được chuyển đổi cho một cài đặt Always On Display khác. Hãy cập nhật để tiếp tục hoạt động.</string>
+    <string name="status_ready">Sẵn sàng sử dụng</string>
+    <string name="status_active">Đang dùng</string>
+
+    <string name="choose_apk">Chọn (các) APK</string>
+    <string name="find_online">Tìm trên APKMirror</string>
+    <string name="convert">Chuyển đổi</string>
+    <string name="update">Cập nhật</string>
+    <string name="apply">Áp dụng</string>
+    <string name="apply_again">Áp dụng lại</string>
+    <string name="remove">Gỡ</string>
+    <string name="landing">Góc nhìn màn hình chính</string>
+    <string name="landing_number">%1$s, góc nhìn %2$d</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Hủy</string>
+    <string name="open_settings">Mở cài đặt</string>
+    <string name="permission_needed">Để cài đặt hình nền đã chuyển đổi, hãy cho phép ứng dụng này cài đặt ứng dụng không rõ nguồn gốc. Sau đó quay lại và thử lại.</string>
+
+    <string name="working">Vui lòng chờ…</string>
+    <string name="downloading">Đang tải xuống…</string>
+    <string name="converting">Đang chuyển đổi cho điện thoại của bạn…</string>
+    <string name="installing">Đang cài đặt…</string>
+    <string name="removing">Đang gỡ…</string>
+
+    <string name="error_update">Không thể kết nối với GitHub. Hãy kiểm tra kết nối internet và thử lại.</string>
+    <string name="error_no_root">Chưa được cấp quyền root.\n\nHãy bật mô-đun trong Vector rồi khởi động lại điện thoại, hoặc cấp quyền root cho “Super Wallpapers for Samsung” trong trình quản lý root và thử lại.</string>
+    <string name="error_no_root_off">Chưa được cấp quyền root.\n\nHãy tắt mô-đun trong Vector rồi khởi động lại điện thoại, hoặc cấp quyền root cho “Super Wallpapers for Samsung” trong trình quản lý root và thử lại.</string>
+    <string name="error_no_vector">Không tìm thấy Vector 2.2 trở lên. Trước tiên hãy cài Vector dưới dạng mô-đun trong trình quản lý root, khởi động lại điện thoại rồi thử lại.</string>
+    <string name="error_restart">Ứng dụng không thể khởi động lại điện thoại khi chưa có quyền root. Vui lòng tự khởi động lại.</string>
+    <string name="error_not_supported">Tệp này không phải là một trong các Super Wallpapers được hỗ trợ.</string>
+    <string name="error_not_original">Tệp này bị hỏng hoặc không đúng. Hãy dùng tệp trên trang mà “Tìm trên APKMirror” mở ra.</string>
+    <string name="error_not_arm64">Đây là phiên bản 32 bit cũ. Hãy tìm phiên bản có ghi arm64-v8a.</string>
+    <string name="error_unsupported_version">Chưa thể chuyển đổi phiên bản hình nền này. Hãy thử phiên bản khác.</string>
+    <string name="error_only_removed">Phiên bản cũ đã được gỡ nhưng phiên bản mới chưa được cài đặt. Hãy chọn lại APK để cài đặt.</string>
+    <string name="error_no_app">Điện thoại này không có ứng dụng nào mở được nội dung này.</string>
+    <string name="error_install">Android không thể cài đặt. Nếu hình nền này được chuyển đổi bởi lần cài đặt ứng dụng trước, hãy gỡ nó trước.</string>
+    <string name="error_no_answer">Android chưa hoàn tất việc cài đặt. Điều này xảy ra trên một số điện thoại khi Play Protect mất quá nhiều thời gian. Hãy thử lại. Nếu lỗi lặp lại, hãy nhanh chóng mở thêm chi tiết trong cửa sổ Play Protect và chọn cài đặt mà không quét.</string>
+    <string name="error_blocked">Điện thoại đã chặn việc cài đặt. Nếu Tự động chặn đang bật, hãy tắt trong Cài đặt, Bảo mật và riêng tư, rồi thử lại.</string>
+    <string name="error_storage">Không thể đọc tệp hoặc không đủ dung lượng trống. Cần khoảng 400 MB khi chuyển đổi.</string>
+    <string name="error_unexpected">Đã xảy ra lỗi. Hãy thử lại. Nếu lỗi lặp lại, hãy khởi động lại điện thoại trước.</string>
+</resources>

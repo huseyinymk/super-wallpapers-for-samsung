@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Inställningar och om appen</string>
+    <string name="back">Tillbaka</string>
+    <string name="version">Version %1$s</string>
+    <string name="my_projects">Mina projekt</string>
+    <string name="license">Licens</string>
+    <string name="third_party_notices">Meddelanden från tredje part</string>
+    <string name="license_notice">Licensierad under GNU GPL 3.0</string>
+    <string name="check_at_start">Sök efter uppdateringar vid start</string>
+    <string name="check_updates">Sök efter uppdateringar</string>
+    <string name="checking">Söker efter uppdateringar…</string>
+    <string name="up_to_date">Ingen uppdatering tillgänglig</string>
+    <string name="check_failed">Ingen kontakt med GitHub – försök igen</string>
+    <string name="update_available">Version %1$s är tillgänglig</string>
+    <string name="install">Installera</string>
+    <string name="close">Stäng</string>
+    <string name="later">Senare</string>
+
+    <string name="link_changed">Ändrad länk upptäckt</string>
+    <string name="link_expected">Förväntad adress:</string>
+    <string name="link_new">Adress från servern:</string>
+    <string name="link_advice">Öppna den förväntade adressen först. Om den inte öppnas eller leder dig till den andra har länken verkligen flyttats. Om den fortfarande öppnar projektets egen sida ska du inte bekräfta.</string>
+    <string name="more_information">Mer information</string>
+    <string name="confirm">Bekräfta</string>
+    <string name="link_why">Länkarna i mina projekt efterfrågas först hos min egen domän, yamakoglu.com. När en adress ändras kan jag därför rätta länken utan att ge ut en ny version.\n\nNormalt skickar min server den förväntade adressen och sidan öppnas direkt. Om mitt användarnamn ändras, eller om kodförrådet flyttas eller stängs, lägger jag in den nya adressen på min server. Din version känner inte till den adressen och frågar därför dig. En ny adress öppnas inte förrän du har bekräftat den.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Dag och natt</string>
+    <string name="same_as_phone">Samma som telefonen</string>
+    <string name="always_night">Alltid natt</string>
+    <string name="always_day">Alltid dag</string>
+    <string name="night_dark_mode">Följ mörkt läge</string>
+    <string name="night_clock">Följ telefonens klocka</string>
+    <string name="day_starts">Dagen börjar</string>
+    <string name="night_starts">Natten börjar</string>
+    <string name="brightness">Ljusstyrka</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Låsskärm</string>
+    <string name="home_screen">Startskärm</string>
+    <string name="reset">Återställ standard</string>
+    <string name="animations">Animationer</string>
+    <string name="animations_on">Alltid på</string>
+    <string name="animations_off">Av</string>
+    <string name="animations_as_android">Samma som Androids animationsskala</string>
+    <string name="refresh_rate">Uppdateringsfrekvens</string>
+    <string name="resolution">Upplösning</string>
+    <string name="language">Språk</string>
+    <string name="report_problem">Rapportera ett problem</string>
+
+    <string name="aod_title">AOD-bakgrund tillgänglig</string>
+    <!-- "Always On Display", "When to show", "Always" and "Show Lock screen wallpaper" are names in Samsung's settings. -->
+    <string name="aod_hint">Din telefon kan visa låsskärmens bakgrund på Always On Display. Slå på Always On Display, ställ in ”När detta ska visas” på ”Alltid” och slå på ”Visa bakgrund för låsskärm”.</string>
+    <string name="aod_settings">AOD-inställningar</string>
+    <string name="root_aod">AOD-bakgrund med Root &amp; Vector</string>
+    <string name="root_aod_hint">Din version av One UI kan inte visa bakgrunder på Always On Display. På en rootad telefon med Vector kan den här appen lägga till det.\n\nAktivera modulen i Vector för de appar den ber om, eller ge ”Super Wallpapers for Samsung” rootåtkomst i din roothanterare. Rootåtkomst används bara för att aktivera appen i Vector automatiskt och starta om telefonen.</string>
+    <string name="module_description">Visar de konverterade bakgrunderna på Always On Display. Telefoner som kan det själva behöver den inte.</string>
+    <string name="switch_on">Slå på</string>
+    <string name="dont_show_again">Visa inte igen</string>
+    <string name="restart_needed">Telefonen måste startas om.</string>
+    <string name="restart_update">Öppna sedan den här appen, tryck på ”Uppdatera” på dina bakgrunder och använd den du tycker om.</string>
+    <string name="restart">Starta om</string>
+    <string name="get_vector">Hämta Vector</string>
+
+    <string name="status_missing">Inte installerad</string>
+    <string name="status_original">Originalversionen är installerad och behöver konverteras</string>
+    <string name="status_foreign">Inte konverterad av den här installationen av appen. Om den inte fungerar, ta bort den och välj APK-filen igen.</string>
+    <string name="status_outdated">Konverterad av en äldre version av appen. Uppdatera den för att få de senaste förbättringarna.</string>
+    <string name="status_without_aod">Inte aktiv på Always On Display än. Uppdatera den för att aktivera den där.</string>
+    <string name="status_with_aod">Konverterad för en annan inställning av Always On Display. Uppdatera den så att den fortsätter att fungera.</string>
+    <string name="status_ready">Redo att användas</string>
+    <string name="status_active">Används</string>
+
+    <string name="choose_apk">Välj APK-fil(er)</string>
+    <string name="find_online">Hitta på APKMirror</string>
+    <string name="convert">Konvertera</string>
+    <string name="update">Uppdatera</string>
+    <string name="apply">Använd</string>
+    <string name="apply_again">Använd igen</string>
+    <string name="remove">Ta bort</string>
+    <string name="landing">Startskärmens vy</string>
+    <string name="landing_number">%1$s, vy %2$d</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Avbryt</string>
+    <string name="open_settings">Öppna inställningar</string>
+    <string name="permission_needed">Tillåt att den här appen installerar okända appar för att kunna installera konverterade bakgrunder. Kom sedan tillbaka och försök igen.</string>
+
+    <string name="working">Vänta…</string>
+    <string name="downloading">Laddar ned…</string>
+    <string name="converting">Konverterar för din telefon…</string>
+    <string name="installing">Installerar…</string>
+    <string name="removing">Tar bort…</string>
+
+    <string name="error_update">Det gick inte att nå GitHub. Kontrollera internetanslutningen och försök igen.</string>
+    <string name="error_no_root">Rootåtkomst beviljades inte.\n\nAktivera modulen i Vector och starta om telefonen, eller ge ”Super Wallpapers for Samsung” rootåtkomst i din roothanterare och försök igen.</string>
+    <string name="error_no_root_off">Rootåtkomst beviljades inte.\n\nInaktivera modulen i Vector och starta om telefonen, eller ge ”Super Wallpapers for Samsung” rootåtkomst i din roothanterare och försök igen.</string>
+    <string name="error_no_vector">Vector 2.2 eller senare hittades inte. Installera det först som en modul i din roothanterare, starta om telefonen och försök igen.</string>
+    <string name="error_restart">Appen kan inte starta om telefonen utan rootåtkomst. Starta om den själv.</string>
+    <string name="error_not_supported">Den här filen är inte en av de Super Wallpapers som stöds.</string>
+    <string name="error_not_original">Filen är skadad eller inte den rätta. Använd filen som ”Hitta på APKMirror” leder till.</string>
+    <string name="error_not_arm64">Det här är en gammal 32-bitarsversion. Leta efter en version märkt arm64-v8a.</string>
+    <string name="error_unsupported_version">Den här versionen av bakgrunden kan inte konverteras än. Prova en annan version.</string>
+    <string name="error_only_removed">Den gamla versionen togs bort, men den nya installerades inte. Välj APK-filen igen för att installera den.</string>
+    <string name="error_no_app">Det finns ingen app på telefonen som kan öppna detta.</string>
+    <string name="error_install">Android kunde inte installera den. Om bakgrunden konverterades av en tidigare installation av appen, ta bort den först.</string>
+    <string name="error_no_answer">Android slutförde inte installationen. Det händer på vissa telefoner när Play Protect tar för lång tid. Försök igen. Om det händer igen, öppna genast mer information i Play Protects fönster och välj att installera utan genomsökning.</string>
+    <string name="error_blocked">Telefonen blockerade installationen. Om Automatisk blockerare är på, stäng av den under Inställningar, Säkerhet och sekretess, och försök igen.</string>
+    <string name="error_storage">Filen kunde inte läsas eller så finns det för lite ledigt utrymme. Omkring 400 MB behövs under konverteringen.</string>
+    <string name="error_unexpected">Något gick fel. Försök igen. Om det händer igen, starta om telefonen först.</string>
+</resources>

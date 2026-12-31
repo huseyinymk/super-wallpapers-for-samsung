@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">సెట్టింగ్‌లు &amp; సమాచారం</string>
+    <string name="back">వెనుకకు</string>
+    <string name="version">వెర్షన్ %1$s</string>
+    <string name="my_projects">నా ప్రాజెక్ట్‌లు</string>
+    <string name="license">లైసెన్స్</string>
+    <string name="third_party_notices">థర్డ్ పార్టీ నోటీసులు</string>
+    <string name="license_notice">GNU GPL 3.0 కింద లైసెన్స్ చేయబడింది</string>
+    <string name="check_at_start">యాప్ ప్రారంభమైనప్పుడు అప్‌డేట్‌ల కోసం చూడండి</string>
+    <string name="check_updates">అప్‌డేట్‌ల కోసం చూడండి</string>
+    <string name="checking">అప్‌డేట్‌ల కోసం చూస్తోంది…</string>
+    <string name="up_to_date">అప్‌డేట్ లేదు</string>
+    <string name="check_failed">GitHub కనెక్షన్ లేదు – మళ్లీ ప్రయత్నించండి</string>
+    <string name="update_available">వెర్షన్ %1$s అందుబాటులో ఉంది</string>
+    <string name="install">ఇన్‌స్టాల్</string>
+    <string name="close">మూసివేయి</string>
+    <string name="later">తర్వాత</string>
+
+    <string name="link_changed">లింక్ మార్పు గుర్తించబడింది</string>
+    <string name="link_expected">ఊహించిన చిరునామా:</string>
+    <string name="link_new">సర్వర్ నుండి వచ్చిన చిరునామా:</string>
+    <string name="link_advice">ముందుగా ఊహించిన చిరునామాను తెరవండి. అది తెరుచుకోకపోయినా లేదా మిమ్మల్ని రెండో చిరునామాకు తీసుకెళ్లినా, లింక్ నిజంగానే మారింది. ఇప్పటికీ ప్రాజెక్ట్ సొంత పేజీయే తెరుచుకుంటే, నిర్ధారించవద్దు.</string>
+    <string name="more_information">మరింత సమాచారం</string>
+    <string name="confirm">నిర్ధారించు</string>
+    <string name="link_why">నా ప్రాజెక్ట్‌లలోని లింక్‌లు ముందుగా నా సొంత డొమైన్ అయిన yamakoglu.comలో చూడబడతాయి. అందువల్ల చిరునామా మారినప్పుడు, కొత్త వెర్షన్ విడుదల చేయకుండానే లింక్‌ను సరిచేయగలను.\n\nసాధారణంగా నా సర్వర్ ఊహించిన చిరునామానే పంపుతుంది, పేజీ వెంటనే తెరుచుకుంటుంది. నా యూజర్‌నేమ్ మారితే, లేదా రిపాజిటరీ వేరే చోటికి మారినా మూసివేయబడినా, కొత్త చిరునామాను నా సర్వర్‌లో నమోదు చేస్తాను. మీ దగ్గరున్న వెర్షన్‌కు ఆ చిరునామా తెలియదు, అందుకే మిమ్మల్ని అడుగుతుంది. మీరు నిర్ధారించే వరకు కొత్త చిరునామా తెరుచుకోదు.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">పగలు మరియు రాత్రి</string>
+    <string name="same_as_phone">ఫోన్ లాగే</string>
+    <string name="always_night">ఎప్పుడూ రాత్రి</string>
+    <string name="always_day">ఎప్పుడూ పగలు</string>
+    <string name="night_dark_mode">డార్క్ మోడ్ ప్రకారం</string>
+    <string name="night_clock">ఫోన్ గడియారం ప్రకారం</string>
+    <string name="day_starts">పగలు ప్రారంభం</string>
+    <string name="night_starts">రాత్రి ప్రారంభం</string>
+    <string name="brightness">ప్రకాశం</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">లాక్ స్క్రీన్</string>
+    <string name="home_screen">హోమ్ స్క్రీన్</string>
+    <string name="reset">డిఫాల్ట్‌కు తిరిగి వెళ్లు</string>
+    <string name="animations">యానిమేషన్‌లు</string>
+    <string name="animations_on">ఎల్లప్పుడూ ఆన్</string>
+    <string name="animations_off">ఆఫ్</string>
+    <string name="animations_as_android">Android యానిమేషన్ స్కేల్ ప్రకారం</string>
+    <string name="refresh_rate">రిఫ్రెష్ రేట్</string>
+    <string name="resolution">రిజల్యూషన్</string>
+    <string name="language">భాష</string>
+    <string name="report_problem">సమస్యను తెలపండి</string>
+
+    <string name="aod_title">AOD వాల్‌పేపర్ అందుబాటులో ఉంది</string>
+    <string name="aod_hint">మీ ఫోన్ లాక్ స్క్రీన్ వాల్‌పేపర్‌ను Always On Displayలో చూపగలదు. Always On Displayను ఆన్ చేసి, “ఎప్పుడు చూపాలి”ని “ఎల్లప్పడూ”కి సెట్ చేసి, “లాక్ స్క్రీన్ వాల్‌పేపర్ చూపు”ను ఆన్ చేయండి.</string>
+    <string name="aod_settings">AOD సెట్టింగ్‌లు</string>
+    <string name="root_aod">Root &amp; Vectorతో AOD వాల్‌పేపర్</string>
+    <string name="root_aod_hint">మీ One UI వెర్షన్ Always On Displayలో వాల్‌పేపర్‌ను చూపలేదు. Vector ఉన్న రూట్ చేసిన ఫోన్‌లో ఈ యాప్ దాన్ని జోడించగలదు.\n\nVectorలో మాడ్యూల్ అడిగే యాప్‌ల కోసం దాన్ని ఎనేబుల్ చేయండి, లేదా మీ root మేనేజర్‌లో “Super Wallpapers for Samsung”కు root యాక్సెస్ ఇవ్వండి. Vectorలో యాప్‌ను ఆటోమేటిక్‌గా ఎనేబుల్ చేయడానికి, ఫోన్‌ను రీస్టార్ట్ చేయడానికి మాత్రమే root యాక్సెస్ వాడబడుతుంది.</string>
+    <string name="module_description">మార్చిన వాల్‌పేపర్‌లను Always On Displayలో చూపుతుంది. దీన్ని స్వయంగా చేయగల ఫోన్‌లకు ఇది అవసరం లేదు.</string>
+    <string name="switch_on">ఆన్ చేయి</string>
+    <string name="dont_show_again">మళ్లీ చూపవద్దు</string>
+    <string name="restart_needed">ఫోన్‌ను రీస్టార్ట్ చేయాలి.</string>
+    <string name="restart_update">తర్వాత ఈ యాప్ తెరిచి, మీ వాల్‌పేపర్‌లపై “అప్‌డేట్” నొక్కి, నచ్చినదాన్ని వర్తింపజేయండి.</string>
+    <string name="restart">రీస్టార్ట్</string>
+    <string name="get_vector">Vector పొందండి</string>
+
+    <string name="status_missing">ఇన్‌స్టాల్ కాలేదు</string>
+    <string name="status_original">అసలు వెర్షన్ ఇన్‌స్టాల్ అయింది, మార్చాలి</string>
+    <string name="status_foreign">ఇది ప్రస్తుతం ఇన్‌స్టాల్ అయి ఉన్న ఈ యాప్ ద్వారా మార్చబడలేదు. పని చేయకపోతే, దాన్ని తీసివేసి APKను మళ్లీ ఎంచుకోండి.</string>
+    <string name="status_outdated">ఈ యాప్ పాత వెర్షన్ ద్వారా మార్చబడింది. తాజా మెరుగుదలలు పొందడానికి అప్‌డేట్ చేయండి.</string>
+    <string name="status_without_aod">Always On Displayలో ఇంకా యాక్టివ్‌గా లేదు. అక్కడ యాక్టివేట్ చేయడానికి అప్‌డేట్ చేయండి.</string>
+    <string name="status_with_aod">Always On Display వేరే సెట్టింగ్ కోసం మార్చబడింది. ఇది పని చేస్తూ ఉండటానికి అప్‌డేట్ చేయండి.</string>
+    <string name="status_ready">వాడటానికి సిద్ధం</string>
+    <string name="status_active">వాడుకలో ఉంది</string>
+
+    <string name="choose_apk">APK(లు) ఎంచుకోండి</string>
+    <string name="find_online">APKMirrorలో వెతకండి</string>
+    <string name="convert">మార్చు</string>
+    <string name="update">అప్‌డేట్</string>
+    <string name="apply">వర్తింపజేయి</string>
+    <string name="apply_again">మళ్లీ వర్తింపజేయి</string>
+    <string name="remove">తీసివేయి</string>
+    <string name="landing">హోమ్ స్క్రీన్ వ్యూ</string>
+    <string name="landing_number">%1$s, వ్యూ %2$d</string>
+    <string name="ok">సరే</string>
+    <string name="cancel">రద్దు</string>
+    <string name="open_settings">సెట్టింగ్‌లు తెరవండి</string>
+    <string name="permission_needed">మార్చిన వాల్‌పేపర్‌లను ఇన్‌స్టాల్ చేయడానికి, తెలియని యాప్‌లను ఇన్‌స్టాల్ చేసేందుకు ఈ యాప్‌కు అనుమతి ఇవ్వండి. తర్వాత తిరిగి వచ్చి మళ్లీ ప్రయత్నించండి.</string>
+
+    <string name="working">దయచేసి వేచి ఉండండి…</string>
+    <string name="downloading">డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="converting">మీ ఫోన్ కోసం మారుస్తోంది…</string>
+    <string name="installing">ఇన్‌స్టాల్ అవుతోంది…</string>
+    <string name="removing">తీసివేస్తోంది…</string>
+
+    <string name="error_update">GitHubను చేరుకోలేకపోయింది. ఇంటర్నెట్ కనెక్షన్‌ను చూసుకుని మళ్లీ ప్రయత్నించండి.</string>
+    <string name="error_no_root">root యాక్సెస్ లభించలేదు.\n\nVectorలో మాడ్యూల్‌ను ఎనేబుల్ చేసి ఫోన్‌ను రీస్టార్ట్ చేయండి, లేదా మీ root మేనేజర్‌లో “Super Wallpapers for Samsung”కు root యాక్సెస్ ఇచ్చి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="error_no_root_off">root యాక్సెస్ లభించలేదు.\n\nVectorలో మాడ్యూల్‌ను డిసేబుల్ చేసి ఫోన్‌ను రీస్టార్ట్ చేయండి, లేదా మీ root మేనేజర్‌లో “Super Wallpapers for Samsung”కు root యాక్సెస్ ఇచ్చి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="error_no_vector">Vector 2.2 లేదా కొత్తది కనబడలేదు. ముందు దాన్ని మీ root మేనేజర్‌లో మాడ్యూల్‌గా ఇన్‌స్టాల్ చేసి, ఫోన్‌ను రీస్టార్ట్ చేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="error_restart">root యాక్సెస్ లేకుండా యాప్ ఫోన్‌ను రీస్టార్ట్ చేయలేదు. దయచేసి మీరే రీస్టార్ట్ చేయండి.</string>
+    <string name="error_not_supported">ఈ ఫైల్ మద్దతు ఉన్న Super Wallpapersలో ఒకటి కాదు.</string>
+    <string name="error_not_original">ఈ ఫైల్ పాడైంది లేదా సరైన ఫైల్ కాదు. “APKMirrorలో వెతకండి” తెరిచే పేజీలోని ఫైల్‌ను ఉపయోగించండి.</string>
+    <string name="error_not_arm64">ఇది పాత 32-బిట్ వెర్షన్. arm64-v8a అని గుర్తు ఉన్న వెర్షన్ కోసం చూడండి.</string>
+    <string name="error_unsupported_version">ఈ వాల్‌పేపర్ వెర్షన్‌ను ఇంకా మార్చలేము. వేరే వెర్షన్‌ను ప్రయత్నించండి.</string>
+    <string name="error_only_removed">పాత వెర్షన్ తీసివేయబడింది, కానీ కొత్తది ఇన్‌స్టాల్ కాలేదు. ఇన్‌స్టాల్ చేయడానికి APKను మళ్లీ ఎంచుకోండి.</string>
+    <string name="error_no_app">దీన్ని తెరవగల యాప్ ఈ ఫోన్‌లో లేదు.</string>
+    <string name="error_install">Android ఇన్‌స్టాల్ చేయలేకపోయింది. ఈ వాల్‌పేపర్‌ను ఈ యాప్ మునుపటి ఇన్‌స్టాలేషన్ మార్చి ఉంటే, ముందు దాన్ని తీసివేయండి.</string>
+    <string name="error_no_answer">Android ఇన్‌స్టాలేషన్‌ను పూర్తి చేయలేదు. Play Protect ఎక్కువ సమయం తీసుకుంటే కొన్ని ఫోన్‌లలో ఇలా జరుగుతుంది. మళ్లీ ప్రయత్నించండి. మళ్లీ జరిగితే, Play Protect విండోలో వెంటనే మరిన్ని వివరాలు తెరిచి, స్కాన్ చేయకుండా ఇన్‌స్టాల్ చేయడాన్ని ఎంచుకోండి.</string>
+    <string name="error_blocked">ఫోన్ ఇన్‌స్టాలేషన్‌ను అడ్డుకుంది. స్వీయ నిరోధకం ఆన్‌లో ఉంటే, సెట్టింగులు, భద్రత మరియు గోప్యతలో దాన్ని ఆఫ్ చేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="error_storage">ఫైల్‌ను చదవలేకపోయింది లేదా తగినంత ఖాళీ స్థలం లేదు. మార్చేటప్పుడు సుమారు 400 MB అవసరం.</string>
+    <string name="error_unexpected">ఏదో తప్పు జరిగింది. మళ్లీ ప్రయత్నించండి. మళ్లీ జరిగితే, ముందుగా ఫోన్‌ను రీస్టార్ట్ చేయండి.</string>
+</resources>

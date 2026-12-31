@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Only to look for a new version of this app, to download it, and to ask where the links lead now. See PRIVACY.md. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <uses-permission android:name="android.permission.SET_WALLPAPER" /> <!-- for LockScreen.kt -->
+
+    <queries>
+        <package android:name="io.github.huseyinymk.superwallpapers.earth" />
+        <package android:name="io.github.huseyinymk.superwallpapers.moon" />
+        <package android:name="io.github.huseyinymk.superwallpapers.mars" />
+        <package android:name="io.github.huseyinymk.superwallpapers.saturn" />
+        <package android:name="io.github.huseyinymk.superwallpapers.geometry" />
+        <package android:name="io.github.huseyinymk.superwallpapers.snowmountain" />
+        <package android:name="io.github.huseyinymk.superwallpapers.flyme" />
+        <package android:name="com.miui.miwallpaper.earth" />
+        <package android:name="com.miui.miwallpaper.moon" />
+        <package android:name="com.miui.miwallpaper.mars" />
+        <package android:name="com.miui.miwallpaper.saturn" />
+        <package android:name="com.miui.miwallpaper.geometry" />
+        <package android:name="com.miui.miwallpaper.snowmountain" />
+        <package android:name="com.flyme.alivewallpaper" />
+    </queries>
+
+    <!-- Vector shows the description in its list of modules. -->
+    <application
+        android:allowBackup="false"
+        android:description="@string/module_description"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:targetApi="33">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Converted wallpapers ask here what the user chose. Read-only, and nothing in it is private. -->
+        <provider
+            android:name=".WallpaperSettingsProvider"
+            android:authorities="io.github.huseyinymk.superwallpapers.settings"
+            android:directBootAware="true"
+            android:exported="true"
+            android:grantUriPermissions="false" />
+    </application>
+</manifest>

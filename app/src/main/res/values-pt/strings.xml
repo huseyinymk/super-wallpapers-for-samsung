@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+  Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+
+  This file is part of Super Wallpapers for Samsung.
+
+  Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, version 3.
+
+  Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License
+  along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+
+  SPDX-License-Identifier: GPL-3.0-only
+-->
+<resources>
+    <string name="settings_about">Ajustes e sobre</string>
+    <string name="back">Voltar</string>
+    <string name="version">Versão %1$s</string>
+    <string name="my_projects">Meus projetos</string>
+    <string name="license">Licença</string>
+    <string name="third_party_notices">Avisos de terceiros</string>
+    <string name="license_notice">Licenciado sob a GNU GPL 3.0</string>
+    <string name="check_at_start">Buscar atualizações ao iniciar</string>
+    <string name="check_updates">Buscar atualizações</string>
+    <string name="checking">Buscando atualizações…</string>
+    <string name="up_to_date">Nenhuma atualização</string>
+    <string name="check_failed">Sem conexão com o GitHub – tentar de novo</string>
+    <string name="update_available">A versão %1$s está disponível</string>
+    <string name="install">Instalar</string>
+    <string name="close">Fechar</string>
+    <string name="later">Depois</string>
+
+    <string name="link_changed">Mudança de link detectada</string>
+    <string name="link_expected">Endereço esperado:</string>
+    <string name="link_new">Endereço recebido do servidor:</string>
+    <string name="link_advice">Abra primeiro o endereço esperado. Se ele não abrir ou levar você ao segundo, o link realmente mudou de lugar. Se ainda abrir a página do próprio projeto, não confirme.</string>
+    <string name="more_information">Mais informações</string>
+    <string name="confirm">Confirmar</string>
+    <string name="link_why">Os links dos meus projetos são consultados primeiro no meu próprio domínio, yamakoglu.com. Assim, quando um endereço muda, posso corrigir o link sem publicar uma nova versão.\n\nNormalmente meu servidor envia o endereço esperado e a página abre na hora. Se meu nome de usuário mudar, ou se o repositório for movido ou fechado, registro o novo endereço no meu servidor. A versão que você tem não conhece esse endereço, por isso pergunta a você. Nenhum endereço novo é aberto antes da sua confirmação.\n\nHüseyin Yamakoğlu</string>
+
+    <string name="day_night">Dia e noite</string>
+    <string name="same_as_phone">Igual ao celular</string>
+    <string name="always_night">Sempre noite</string>
+    <string name="always_day">Sempre dia</string>
+    <string name="night_dark_mode">Seguir o modo escuro</string>
+    <string name="night_clock">Seguir o relógio do celular</string>
+    <string name="day_starts">Início do dia</string>
+    <string name="night_starts">Início da noite</string>
+    <string name="brightness">Brilho</string>
+    <string name="aod">Always On Display</string>
+    <string name="lock_screen">Tela de bloqueio</string>
+    <string name="home_screen">Tela inicial</string>
+    <string name="reset">Restaurar padrão</string>
+    <string name="animations">Animações</string>
+    <string name="animations_on">Sempre ativadas</string>
+    <string name="animations_off">Desativadas</string>
+    <string name="animations_as_android">Igual à escala de animação do Android</string>
+    <string name="refresh_rate">Taxa de atualização</string>
+    <string name="resolution">Resolução</string>
+    <string name="language">Idioma</string>
+    <string name="report_problem">Relatar um problema</string>
+
+    <string name="aod_title">Plano de fundo disponível no AOD</string>
+    <string name="aod_hint">Seu celular pode mostrar o plano de fundo da tela de bloqueio no Always On Display. Ative o Always On Display, defina “Quando mostrar” como “Sempre” e ative “Exib. pap. parede Tela bloqueio”.</string>
+    <string name="aod_settings">Ajustes do AOD</string>
+    <string name="root_aod">Plano de fundo no AOD com Root e Vector</string>
+    <string name="root_aod_hint">Sua versão da One UI não consegue mostrar planos de fundo no Always On Display. Em um celular com root e Vector, este app pode adicionar isso.\n\nAtive o módulo no Vector para os apps que ele pede ou conceda acesso root ao “Super Wallpapers for Samsung” no seu gerenciador de root. O acesso root só é usado para ativar o app no Vector automaticamente e reiniciar o celular.</string>
+    <string name="module_description">Mostra os planos de fundo convertidos no Always On Display. Celulares que já fazem isso não precisam dele.</string>
+    <string name="switch_on">Ativar</string>
+    <string name="dont_show_again">Não mostrar de novo</string>
+    <string name="restart_needed">O celular precisa reiniciar.</string>
+    <string name="restart_update">Depois abra este app, toque em “Atualizar” nos seus planos de fundo e aplique o que quiser.</string>
+    <string name="restart">Reiniciar</string>
+    <string name="get_vector">Obter o Vector</string>
+
+    <string name="status_missing">Não instalado</string>
+    <string name="status_original">Versão original instalada, precisa ser convertida</string>
+    <string name="status_foreign">Não foi convertido por esta instalação do app. Se não funcionar, remova-o e escolha o APK de novo.</string>
+    <string name="status_outdated">Convertido por uma versão mais antiga deste app. Atualize-o para ter as correções mais recentes.</string>
+    <string name="status_without_aod">Ainda não está ativo no Always On Display. Atualize-o para ativá-lo lá.</string>
+    <string name="status_with_aod">Convertido para outra configuração do Always On Display. Atualize-o para que continue funcionando.</string>
+    <string name="status_ready">Pronto para usar</string>
+    <string name="status_active">Em uso</string>
+
+    <string name="choose_apk">Escolher APK(s)</string>
+    <string name="find_online">Buscar no APKMirror</string>
+    <string name="convert">Converter</string>
+    <string name="update">Atualizar</string>
+    <string name="apply">Aplicar</string>
+    <string name="apply_again">Aplicar de novo</string>
+    <string name="remove">Remover</string>
+    <string name="landing">Vista da tela inicial</string>
+    <string name="landing_number">%1$s, vista %2$d</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancelar</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="permission_needed">Para instalar os planos de fundo convertidos, permita que este app instale apps desconhecidos. Depois volte e tente de novo.</string>
+
+    <string name="working">Aguarde…</string>
+    <string name="downloading">Baixando…</string>
+    <string name="converting">Convertendo para o seu celular…</string>
+    <string name="installing">Instalando…</string>
+    <string name="removing">Removendo…</string>
+
+    <string name="error_update">Não foi possível acessar o GitHub. Verifique sua conexão com a internet e tente de novo.</string>
+    <string name="error_no_root">O acesso root não foi concedido.\n\nAtive o módulo no Vector e reinicie o celular, ou conceda acesso root ao “Super Wallpapers for Samsung” no seu gerenciador de root e tente de novo.</string>
+    <string name="error_no_root_off">O acesso root não foi concedido.\n\nDesative o módulo no Vector e reinicie o celular, ou conceda acesso root ao “Super Wallpapers for Samsung” no seu gerenciador de root e tente de novo.</string>
+    <string name="error_no_vector">O Vector 2.2 ou mais recente não foi encontrado. Instale-o primeiro como módulo no seu gerenciador de root, reinicie o celular e tente de novo.</string>
+    <string name="error_restart">O app não consegue reiniciar o celular sem acesso root. Reinicie-o você mesmo.</string>
+    <string name="error_not_supported">Este arquivo não é um dos Super Wallpapers compatíveis.</string>
+    <string name="error_not_original">Este arquivo está danificado ou não é o correto. Use o arquivo indicado em “Buscar no APKMirror”.</string>
+    <string name="error_not_arm64">Esta é uma versão antiga de 32 bits. Procure uma versão marcada como arm64-v8a.</string>
+    <string name="error_unsupported_version">Esta versão do plano de fundo ainda não pode ser convertida. Tente outra versão.</string>
+    <string name="error_only_removed">A versão antiga foi removida, mas a nova não foi instalada. Escolha o APK de novo para instalá-la.</string>
+    <string name="error_no_app">Não há nenhum app neste celular que possa abrir isto.</string>
+    <string name="error_install">O Android não conseguiu instalar. Se este plano de fundo foi convertido por uma instalação anterior deste app, remova-o primeiro.</string>
+    <string name="error_no_answer">O Android não concluiu a instalação. Isso acontece em alguns celulares quando o Play Protect demora demais. Tente de novo. Se acontecer outra vez, abra logo os detalhes na janela do Play Protect e escolha instalar sem verificar.</string>
+    <string name="error_blocked">O celular bloqueou a instalação. Se o Bloqueador automático estiver ativado, desative-o em Configurações, Segurança e privacidade, e tente de novo.</string>
+    <string name="error_storage">Não foi possível ler o arquivo ou não há espaço livre suficiente. São necessários cerca de 400 MB durante a conversão.</string>
+    <string name="error_unexpected">Algo deu errado. Tente de novo. Se acontecer outra vez, reinicie o celular primeiro.</string>
+</resources>

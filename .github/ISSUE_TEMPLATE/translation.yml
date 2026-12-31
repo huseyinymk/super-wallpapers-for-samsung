@@ -1,0 +1,61 @@
+# Super Wallpapers for Samsung - brings Xiaomi's and Meizu's super wallpapers to Samsung Galaxy phones
+# Copyright (C) 2026 Hüseyin Yamakoğlu <huseyin@yamakoglu.com>
+#
+# This file is part of Super Wallpapers for Samsung.
+#
+# Super Wallpapers for Samsung is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, version 3.
+#
+# Super Wallpapers for Samsung is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with Super Wallpapers for Samsung.  If not, see <https://www.gnu.org/licenses/>.
+#
+# SPDX-License-Identifier: GPL-3.0-only
+
+name: Translation
+description: Report a wrong, awkward or cut-off text in the app or the README
+labels: ["translation"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: e.g. Deutsch
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the text?
+      options:
+        - In the app
+        - In the README
+    validations:
+      required: true
+
+  - type: textarea
+    id: text
+    attributes:
+      label: The text as it is now
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should it say?
+      description: Leave this empty if you do not know.
+
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission
+      options:
+        - label: I allow what I write and attach in this issue, including my later comments, to be used, changed and published in every version of Super Wallpapers for Samsung, free of charge and under any license.
+          required: true

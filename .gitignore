@@ -1,0 +1,23 @@
+# Xiaomi APKs are proprietary and large: never commit them
+super-wallpaper-apps/
+*.apk
+*.apks
+*.xapk
+
+# Signing material
+*.jks
+*.keystore
+keystore.properties
+
+# Android / Gradle / IDE
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+
+# The test fixture is our own tiny APK
+!converter/src/test/resources/fixture.apk
